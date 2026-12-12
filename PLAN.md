@@ -67,3 +67,9 @@ node projects/buried-atlas-auto/cloud.mjs pull <slug> | runs | engine
 - In the automatic kit: TRENCH chapter cards, find cards, dig grid, scan sweep, dateline, timeline, numbers, quotes, title, end card. No animated maps yet (Claude can add by hand).
 - AI renders need Kaggle secrets; without them the plan gate has only real photos (still fine for most topics, real ≥ ⅓ is easy).
 - Free claude.ai: the gate-1 packet is large (~150k characters of sources); if it is too long for the free plan, Claude Code does it.
+
+## Online (set up 2026-12-12)
+- Dashboard: https://buried-atlas-studio.shaikhsebt.workers.dev (password = DASH_PASSWORD in `projects/buried-atlas-auto/.env`)
+- Repo: public https://github.com/shaikhsamiuddin848-droid/buried-atlas-auto · token "buried-atlas-studio" (only this repo; Actions/Contents/Workflows read-write; expires 2027-12-10) in `.env` as BA_GH_TOKEN and as the Worker secret GH_TOKEN.
+- Still for the user: repo secret `AI33_API_KEY` (Settings → Secrets and variables → Actions); until then `node projects/buried-atlas-auto/cloud.mjs pc-voice <slug>`. Optional KAGGLE_USERNAME + KAGGLE_KEY (AI renders), GEMINI_API_KEY / GROQ_API_KEY (free draft).
+- Local dashboard: `node projects/buried-atlas-auto/studio.mjs serve` → http://localhost:8791
