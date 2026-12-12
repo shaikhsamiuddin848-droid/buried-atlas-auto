@@ -1,0 +1,97 @@
+{
+  "id": "buried-atlas",
+  "displayName": "Buried Atlas",
+  "handle": "@BuriedAtlasDocs (check availability when creating the channel; fallbacks @BuriedAtlas, @BuriedAtlasHistory)",
+  "tagline": "The map of everything we lost.",
+  "audience": "United States first (English-speaking worldwide second)",
+  "style": "footage",
+  "niche": "Archaeology-discovery documentaries: lost cities, sealed tombs, shipwrecks, decoded scripts and vanished civilisations, told through HOW they were found (the dig, the LiDAR flight, the muon scan, the CT scan, the diver, the codebreaker) and what the find changed. Every video = a real find + the people who found it + what it overturned + what is still unknown.",
+  "lane": "Human past from the first towns (~10,000 BCE) to ~1700 CE, through archaeology. NOT: Earth's deep past, fossils, human evolution / early humans (Deep Time); strange places as they are today (Strange Earth: it already did Göbekli Tepe, Derinkuyu, the Paris catacombs, Nazca); geopolitics/megaprojects (Decoded Planet, Mega Machines); survival stories (Last Light, Dernier Souffle); animals / nature (the other new discovery channel). If a topic is on two lists, make it on one channel only.",
+  "description": "Faceless, voiceover-only (no AI avatar or presenter) archaeology documentaries, 25–35 min. Real site, artifact, excavation and museum photos (≥ a third, Wikimedia Commons / museum open access / agency LiDAR), period maps and plans, plus photoreal AI reconstructions of the places and objects as they were (never a real named person). Warm, wise American narrator, steady premium pace, a dig-site / museum-catalogue look: umber and papyrus with lapis-blue accents.",
+  "referenceChannel": "Niche study 2026-12-11 (channels/_research/discovery-niche.md + 'Buried Atlas' section): long archaeology compilations and 'greatest discoveries of the year' documentaries get high views; Astrum Earth / Mr. Science style honest curiosity titles and cinematic thumbnails apply.",
+  "language": "English (American spelling; miles/feet first, metric in brackets; dates as 'BCE/CE' on screen, 'BC/AD' acceptable in narration, never mixed in one video)",
+  "minMinutes": 25,
+  "targetMinutes": [25, 35],
+  "script": {
+    "wordsTarget": 4000,
+    "wordsRange": [3000, 5000],
+    "rules": "rules.md",
+    "topics": "topics.md"
+  },
+  "voice": {
+    "engine": "ai33",
+    "id": "elevenlabs_pqHfZKP75CvOlQylNhV4",
+    "name": "Bill - Wise, Mature, Balanced (American, ElevenLabs via ai33.pro)",
+    "speed": 0.95,
+    "note": "Chosen by the user 2026-12-11. Used only by Buried Atlas (George = Deep Time, Adam = Strange Earth, Christian = Last Light, David = Bell to Bell, Pierre = Dernier Souffle). Speed 0.95 like Deep Time (try a 1-min sample with video #1 and adjust). Key AI33_API_KEY in .env; ~1.25 credits per character, a 4,000-word script ≈ 30K characters: check credits (node scripts/ai33-tts.mjs --credits) before voicing.",
+    "fallback": {
+      "engine": "edge-tts",
+      "id": "en-US-RogerNeural",
+      "rate": "-6%"
+    }
+  },
+  "music": {
+    "folder": "music/buried-atlas",
+    "file": "music/buried-atlas/main.mp3",
+    "dbUnderVoice": -20,
+    "crossfade": 4,
+    "credit": "Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/): see music/buried-atlas/CREDITS.txt",
+    "note": "Own set in music/buried-atlas/ (ancient-world ambience, low mystery, slow wonder, no vocals): Kevin MacLeod CC BY with credit (Epidemic Sound MCP returns 401). Never another channel's tracks."
+  },
+  "loudnessLUFS": -14,
+  "look": {
+    "feel": "a museum catalogue come alive: dig-site light, dust in the air, objects lit like museum cases; calm, curious, wise",
+    "grade": "warm umber shadows, papyrus highlights, slightly lifted blacks like old excavation photos; never Deep Time's crushed obsidian, Strange Earth's sulphur journal, Last Light's teal or Mega Machines' gold",
+    "shotSeconds": [5, 7],
+    "motion": "every still gets a slow push/pan; plans and maps drift; a LiDAR-style scan sweep reveals a site at key moments",
+    "text": "very little: a find card (museum label) on key objects, a dateline ruler when the story jumps in time, big Red Hat Mono numbers on 4–6 key facts, small source/AI tag; no headline cards, no news bars",
+    "transitions": "hard cuts inside a chapter; a 1.2 s 'brush reveal' (sand brushed away) between chapters",
+    "realShare": "at least a third of every video is real material (site/excavation photos, artifacts, museum objects, LiDAR/scan images, period maps/plans). AI renders show the site as it was, objects whole, cut-aways; tagged AI RECONSTRUCTION."
+  },
+  "thumbnail": "one big cinematic visual (the find, the site, or a photoreal reconstruction), warm umber edges, 2–4 words in DM Serif Display (papyrus white, one word in lapis blue); optional tiny Red Hat Mono dateline tag ('2,500 YEARS UNDERGROUND'). No arrows, circles, faces of real people, logos or news bars.",
+  "titleFormula": "honest curiosity, short: 'The Lost City <found by/under> <X>' / 'What They Found Inside <sealed thing>' / 'We Finally Read <script>' / 'The <object> That Rewrote <history>' / 'Why <civilisation> Vanished'. Never SHOCKING / BREAKING / 'archaeologists are terrified' / ALL CAPS / aliens or lost-advanced-race claims.",
+  "footageSources": [
+    "npm run archive (Wikimedia Commons: sites, artifacts, excavation and museum photos under free licences)",
+    "museum open-access collections (The Met, Smithsonian, Rijksmuseum, Art Institute of Chicago, Cleveland Museum of Art: CC0) — credit each",
+    "agency/university LiDAR and scan images only with a free licence or clear permission (else describe, don't show)",
+    "npm run footage (Pexels/Pixabay: generic desert, jungle, sea, dust; labelled honestly, never a different site posing as the real one)",
+    "npm run kaggle (free photoreal AI reconstructions of places and objects as they were)",
+    "npm run clip (photo moves, short fair-use excerpts ≤8 s, webm→mp4)"
+  ],
+  "projectsDir": "projects/buried-atlas",
+  "outputDir": "output/buried-atlas",
+  "publish": {
+    "tags": ["archaeology", "ancient history", "lost civilizations", "history documentary", "ancient discoveries", "Buried Atlas"],
+    "hashtags": ["#BuriedAtlas", "#Archaeology", "#AncientHistory"],
+    "footer": "BURIED ATLAS: the map of everything we lost. Voiceover documentaries about the archaeological finds that rewrote history.",
+    "chapters": true,
+    "sources": true,
+    "disclaimer": "Reconstructions of sites and objects are AI renders based on the excavation reports and papers listed below; photos of the real sites, finds and museum objects are credited. No real historical person is AI-generated. Where archaeologists still disagree, the video says so."
+  },
+  "brand": {
+    "colors": {
+      "umber": "#14100c",
+      "trench": "#2b231b",
+      "papyrus": "#ecdfc4",
+      "dust": "#b9a98a",
+      "lapis": "#4f7fdc",
+      "terracotta": "#c0663e"
+    },
+    "fonts": {
+      "title": "DM Serif Display",
+      "text": "Source Sans 3",
+      "data": "Red Hat Mono"
+    },
+    "signature": [
+      "Find card: museum catalogue label (FIND 07 · object · date · where/when found) with a lapis left rule",
+      "Dig grid: excavation grid squares (A1, B2…) laid over a site photo, one square highlighted in lapis",
+      "Scan sweep: a LiDAR-style horizontal sweep that turns a photo/render into a lapis point-cloud reveal",
+      "Dateline: BCE | CE ruler with tick marks, a lapis diamond slides to the year",
+      "Chapter card: 'TRENCH IV' in small Red Hat Mono + chapter name in DM Serif Display between thin double rules (excavation trench), brush reveal in/out",
+      "Big numbers: Red Hat Mono count-up in lapis, unit in papyrus"
+    ],
+    "files": ["brand/logo.png", "brand/avatar.png", "brand/banner.png", "brand/watermark.png"],
+    "logo": "half-buried atlas globe: papyrus globe outline with meridians sinking below a ground line, excavation grid under it, lapis find-marker diamond; BURIED ATLAS in DM Serif Display",
+    "kit": "graphics/assets/buried-atlas/ba.js"
+  }
+}

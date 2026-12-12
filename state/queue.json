@@ -1,0 +1,411 @@
+{
+ "note": "Buried Atlas Auto topic queue (from channels/buried-atlas/topics.md). status: idea | active | done | uploaded; manual = made by hand. Optional per topic: wiki [titles], urls [papers], photoQueries, photoExclude, scenes, words. One video a week at most (rules.md).",
+ "weeklyTarget": 1,
+ "topics": [
+  {
+   "slug": "maya-lidar",
+   "topic": "Maya LiDAR survey (PACUNAM 2018, Valeriana 2024)",
+   "title": "The Lost Maya Cities Lasers Found Under the Jungle",
+   "angle": "airborne LiDAR stripped the Guatemalan and Mexican jungle and revealed tens of thousands of structures, causeways and whole cities (PACUNAM 2018, Canuto/Estrada-Belli; Valeriana in Campeche 2024, Auld-Thomas); what it changed about how many Maya lived there",
+   "wiki": [
+    "Maya civilization",
+    "Lidar",
+    "El Mirador"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "great-pyramid-void",
+   "topic": "ScanPyramids muon scans of the Great Pyramid",
+   "title": "What the Muon Scan Found Inside the Great Pyramid",
+   "angle": "cosmic-ray muons revealed the 'Big Void' above the Grand Gallery (Nature 2017) and a hidden corridor behind the north face (2023, filmed with an endoscope); what it might be and what it is not",
+   "wiki": [
+    "ScanPyramids",
+    "Great Pyramid of Giza",
+    "Muon tomography"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "uluburun",
+   "topic": "Uluburun shipwreck (Late Bronze Age)",
+   "title": "The Shipwreck That Rewrote Bronze Age Trade",
+   "angle": "a sponge diver's 'metal biscuits with ears' in 1982 led to a 14th-century BCE ship carrying ten tons of copper, tin, glass, ebony and gold from seven cultures (INA, Bass and Pulak, 22,000 dives)",
+   "wiki": [
+    "Uluburun shipwreck",
+    "Late Bronze Age collapse",
+    "Oxhide ingot"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "herculaneum-scrolls",
+   "topic": "Herculaneum papyri and the Vesuvius Challenge",
+   "title": "We Finally Read the Scrolls Burned by Vesuvius",
+   "angle": "carbonised scrolls from the Villa of the Papyri that crumble when opened, virtual unwrapping (Seales), and the 2023 Vesuvius Challenge students who read the first words with AI ink detection",
+   "wiki": [
+    "Herculaneum papyri",
+    "Vesuvius Challenge",
+    "Villa of the Papyri"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "tutankhamun-tomb",
+   "topic": "Tutankhamun's tomb KV62 (Carter 1922)",
+   "title": "What Howard Carter Really Found in the Boy King's Tomb",
+   "angle": "the last step found in November 1922, the sealed doors, 5,000+ objects catalogued over ten years, the 'curse' myth checked against the facts, and what CT scans and DNA said later. Tutankhamun only from his mask/statues, never AI",
+   "wiki": [
+    "KV62",
+    "Tutankhamun",
+    "Howard Carter"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "antikythera",
+   "topic": "Antikythera mechanism",
+   "title": "The 2,000-Year-Old Computer Found in a Shipwreck",
+   "angle": "sponge divers in 1900–01, a lump of corroded bronze ignored for decades, Price's X-rays, the 2005 CT scans that read its hidden inscriptions, and the 2021 UCL model of its front",
+   "wiki": [
+    "Antikythera mechanism",
+    "Antikythera wreck"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "sutton-hoo",
+   "topic": "Sutton Hoo ship burial",
+   "title": "The Ghost Ship Buried in an English Field",
+   "angle": "a self-taught excavator (Basil Brown) found the imprint of a 27 m ship and an Anglo-Saxon king's treasure in 1939 weeks before WWII; the helmet rebuilt from 500 fragments",
+   "wiki": [
+    "Sutton Hoo",
+    "Sutton Hoo helmet",
+    "Basil Brown"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "qin-tomb",
+   "topic": "Mausoleum of Qin Shi Huang and the Terracotta Army",
+   "title": "What Is Still Sealed Inside the First Emperor's Tomb",
+   "angle": "farmers digging a well in 1974, 8,000 clay soldiers, the original paint, and the unopened burial mound with mercury readings in the soil (Sima Qian's account checked against the tests)",
+   "wiki": [
+    "Terracotta Army",
+    "Mausoleum of the First Qin Emperor"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "thonis-heracleion",
+   "topic": "Thonis-Heracleion (sunken Egyptian port)",
+   "title": "The Egyptian City That Sank Into the Sea",
+   "angle": "a port known only from Herodotus, found in 2000 under Aboukir Bay by Franck Goddio's team: colossal statues, temple, 70+ shipwrecks, and how the city slid into the sea",
+   "wiki": [
+    "Thonis-Heracleion",
+    "Canopus, Egypt",
+    "Franck Goddio"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "vasa",
+   "topic": "Vasa warship (1628, raised 1961)",
+   "title": "The Warship That Sank Minutes Into Its First Voyage",
+   "angle": "Sweden's mightiest warship capsized in Stockholm harbour, was found by an amateur in 1956 and lifted almost whole in 1961; why it sank and why it survived",
+   "wiki": [
+    "Vasa (ship)",
+    "Anders Franzén"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "sanxingdui",
+   "topic": "Sanxingdui bronze culture",
+   "title": "The Bronze Masks That Don't Fit Chinese History",
+   "angle": "sacrificial pits found by farmers in 1986 and new pits opened in 2020–22: giant bronze masks and trees from a culture no text mentions",
+   "wiki": [
+    "Sanxingdui",
+    "Shu (state)"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "otzi",
+   "topic": "Ötzi the Iceman",
+   "title": "The Iceman's Last Day",
+   "angle": "hikers found him in 1991; the arrowhead in his shoulder (2001), his last meals, his tattoos and his genome. A real person: never AI-drawn, only the museum's photos and the reconstruction model credited as such",
+   "wiki": [
+    "Ötzi",
+    "South Tyrol Museum of Archaeology"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "bronze-age-collapse",
+   "topic": "Late Bronze Age collapse",
+   "title": "Why Every Bronze Age Empire Fell at Once",
+   "angle": "around 1177 BCE the Hittites, Mycenaeans and Ugarit fell; the burned tablets, the Sea Peoples reliefs, and the drought evidence from lake cores",
+   "wiki": [
+    "Late Bronze Age collapse",
+    "Sea Peoples",
+    "Ugarit"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "amazon-lost-cities",
+   "topic": "Upano Valley and pre-Columbian Amazon cities",
+   "title": "The Lost Cities of the Amazon",
+   "angle": "LiDAR in Ecuador's Upano Valley (Science, 2024) showed a 2,500-year-old garden-city network; Kuhikugu, terra preta, and the end of the 'untouched rainforest' idea",
+   "wiki": [
+    "Upano Valley sites",
+    "Kuhikugu",
+    "Terra preta"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "linear-b",
+   "topic": "Decipherment of Linear B",
+   "title": "How an Architect Cracked a Lost Script",
+   "angle": "clay tablets from Knossos baked by the palace fire, Alice Kober's grids, and Michael Ventris's 1952 proof that it was Greek, centuries older than anyone thought",
+   "wiki": [
+    "Linear B",
+    "Michael Ventris",
+    "Alice Kober"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "rosetta-stone",
+   "topic": "Rosetta Stone and the decipherment of hieroglyphs",
+   "title": "The Stone That Unlocked Ancient Egypt",
+   "angle": "found by French soldiers in 1799, seized by the British, and the race between Young and Champollion that ended in 1822",
+   "wiki": [
+    "Rosetta Stone",
+    "Jean-François Champollion",
+    "Egyptian hieroglyphs"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "indus-cities",
+   "topic": "Mohenjo-daro and the Indus Valley Civilisation",
+   "title": "Why the Indus Cities Were Abandoned",
+   "angle": "planned cities with drains 4,500 years ago, a script still unread, and the evidence for why they emptied (river shifts, monsoon weakening)",
+   "wiki": [
+    "Mohenjo-daro",
+    "Indus Valley Civilisation",
+    "Indus script"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "pompeii-new-digs",
+   "topic": "New excavations at Pompeii (Regio V, 2018–2025)",
+   "title": "What They're Still Finding in Pompeii",
+   "angle": "the dig that moved the eruption date to October, the fast-food counter, the black banquet room, the slave room, and the DNA that rewrote the story of the plaster casts (2024)",
+   "wiki": [
+    "Pompeii",
+    "Eruption of Mount Vesuvius in 79 AD",
+    "Garden of the Fugitives"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "ur-royal-cemetery",
+   "topic": "Royal Cemetery at Ur",
+   "title": "The Royal Death Pits of Ur",
+   "angle": "Leonard Woolley's 1920s dig: Queen Puabi's headdress, the Great Death Pit with 74 attendants, the Standard of Ur, and the 2009 CT scans of the skulls",
+   "wiki": [
+    "Royal Cemetery at Ur",
+    "Leonard Woolley",
+    "Puabi"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "mary-rose",
+   "topic": "Mary Rose (Henry VIII's warship)",
+   "title": "The Lost Warship and the 19,000 Objects Inside",
+   "angle": "sank in 1545 in front of the king, found in 1971, raised 1982; the crew's bones, longbows, nit combs and the archers' shoulders",
+   "wiki": [
+    "Mary Rose",
+    "Mary Rose Museum"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "catalhoyuk",
+   "topic": "Çatalhöyük",
+   "title": "The 9,000-Year-Old Town With No Streets",
+   "angle": "a Neolithic town entered through the roofs, burials under the floors, and what 25 years of Hodder's excavation says about equality",
+   "wiki": [
+    "Çatalhöyük",
+    "Ian Hodder"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "great-zimbabwe",
+   "topic": "Great Zimbabwe",
+   "title": "The Stone City Colonial Rulers Said Africans Couldn't Build",
+   "angle": "dry-stone walls 11 m high, gold-trade wealth, the 1905 and 1929 digs that proved African builders, and the censorship that followed in Rhodesia",
+   "wiki": [
+    "Great Zimbabwe",
+    "Kingdom of Zimbabwe"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "cahokia",
+   "topic": "Cahokia (Mississippian city)",
+   "title": "America's Forgotten City of Mounds",
+   "angle": "the largest city north of Mexico around 1100 CE, Monks Mound, Woodhenge, Mound 72 burials, and why it emptied",
+   "wiki": [
+    "Cahokia",
+    "Monks Mound",
+    "Mississippian culture"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "petra-hidden",
+   "topic": "Petra discoveries (Treasury tomb 2024, satellite platform 2016)",
+   "title": "What Lies Beneath Petra",
+   "angle": "the Nabataean city carved in rock, the monumental platform found by satellite in 2016, and the 2024 tomb with 12 skeletons under the Treasury",
+   "wiki": [
+    "Petra",
+    "Al-Khazneh",
+    "Nabataean Kingdom"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "dead-sea-scrolls",
+   "topic": "Dead Sea Scrolls (Qumran)",
+   "title": "The Scrolls a Shepherd Found in a Cave",
+   "angle": "a stone thrown into a cave in 1946/47, 900 manuscripts, the forgeries in the Museum of the Bible, and new DNA and AI handwriting studies",
+   "wiki": [
+    "Dead Sea Scrolls",
+    "Qumran Caves"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "nebra-sky-disc",
+   "topic": "Nebra sky disc",
+   "title": "The Oldest Map of the Sky Was Found by Looters",
+   "angle": "dug up illegally with a metal detector in 1999, recovered in a police sting in 2002, and the dating debate around it",
+   "wiki": [
+    "Nebra sky disc"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "richard-iii-car-park",
+   "topic": "Exhumation of Richard III",
+   "title": "The King Found Under a Car Park",
+   "angle": "the 2012 Leicester dig that found him on day one, the curved spine, the battle wounds and the DNA match through a living relative. Only portraits and the skeleton as the university published it",
+   "wiki": [
+    "Exhumation and reburial of Richard III of England",
+    "Richard III of England"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "hattusa-tablets",
+   "topic": "Hattusa and the Hittite archives",
+   "title": "The Forgotten Empire Found by Its Own Letters",
+   "angle": "an empire almost erased from memory, rediscovered from clay-tablet archives at Boğazköy, Hrozný's 1915 decipherment and the oldest peace treaty",
+   "wiki": [
+    "Hattusa",
+    "Hittites",
+    "Egyptian–Hittite peace treaty"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "angkor-hidden-city",
+   "topic": "Angkor LiDAR and Mahendraparvata",
+   "title": "The Hidden City Around Angkor",
+   "angle": "2012 and 2015 LiDAR flights revealed a vast urban landscape around the temples and a lost city on Phnom Kulen",
+   "wiki": [
+    "Angkor",
+    "Mahendraparvata",
+    "Angkor Wat"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "ashurbanipal-library",
+   "topic": "Library of Ashurbanipal and the flood tablet",
+   "title": "The Library That Burned and Survived",
+   "angle": "fire baked 30,000 clay tablets at Nineveh, and in 1872 a self-taught British Museum assistant (George Smith) read a flood story older than Genesis",
+   "wiki": [
+    "Library of Ashurbanipal",
+    "George Smith (Assyriologist)",
+    "Epic of Gilgamesh"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "tanis-egypt",
+   "topic": "Royal tombs of Tanis (Montet 1939)",
+   "title": "The Royal Tombs the World Ignored",
+   "angle": "Pierre Montet found intact silver coffins and gold masks of the 21st dynasty in 1939–40, and the war made the world forget them",
+   "wiki": [
+    "Tanis",
+    "Pierre Montet",
+    "Psusennes I"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "staffordshire-hoard",
+   "topic": "Staffordshire Hoard",
+   "title": "The Metal Detector Find of the Century",
+   "angle": "a man with a detector in a farm field in 2009, 4,600 pieces of Anglo-Saxon gold war gear, and the years it took to understand them",
+   "wiki": [
+    "Staffordshire Hoard"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "mask-of-agamemnon",
+   "topic": "Grave Circle A, Mycenae",
+   "title": "The Gold Mask That Isn't Agamemnon",
+   "angle": "Schliemann's 1876 dig, the gold death masks, why the famous one is centuries too old for any Trojan War king, and the forgery debate",
+   "wiki": [
+    "Mask of Agamemnon",
+    "Grave Circle A, Mycenae",
+    "Heinrich Schliemann"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "troy",
+   "topic": "Troy (Hisarlik)",
+   "title": "Was Troy Real?",
+   "angle": "Calvert and Schliemann's trenches, nine cities on top of each other, Korfmann's lower town, and what the Hittite letters about 'Wilusa' suggest",
+   "wiki": [
+    "Troy",
+    "Wilusa",
+    "Frank Calvert"
+   ],
+   "status": "idea"
+  },
+  {
+   "slug": "black-sea-wrecks",
+   "topic": "Black Sea Maritime Archaeology Project",
+   "title": "The Perfect Shipwrecks at the Bottom of the Black Sea",
+   "angle": "oxygen-free water kept 60+ wrecks almost intact, including the oldest intact shipwreck known (a 2,400-year-old Greek ship found 2018)",
+   "wiki": [
+    "Maritime archaeology",
+    "Black Sea"
+   ],
+   "status": "idea"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+Buried Atlas music (Kevin MacLeod, incompetech.com, Creative Commons: By Attribution 4.0, https://creativecommons.org/licenses/by/4.0/)
+Used only by the Buried Atlas channel (Epidemic Sound MCP returns HTTP 401). Credit line per track used, in the video description:
+Music: "<Track Name>" by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License
+desert-city.mp3 = "Desert City" (main bed: ancient-world ambience, cold opens) — main.mp3 is a copy
+lost-frontier.mp3 = "Lost Frontier" (wonder: discovery moments, the city alive)
+hiding-your-reality.mp3 = "Hiding Your Reality" (low mystery: sealed rooms, unread scripts)
+ancient-rite.mp3 = "Ancient Rite" (tension: tombs, collapse, destruction)
+return-of-the-mummy.mp3 = "Return of the Mummy" (adventure: the dig/dive, expedition chapters; use sparingly)

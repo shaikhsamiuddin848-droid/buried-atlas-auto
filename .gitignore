@@ -1,0 +1,14 @@
+*.log
+.env
+node_modules/
+worker/.dev.vars
+worker/.wrangler/
+engine/.env
+engine/projects/
+engine/output/
+engine/graphics/compositions/*/
+!engine/graphics/compositions/buried-atlas-brand/
+engine/graphics/assets/*/
+!engine/graphics/assets/explainer/
+!engine/graphics/assets/buried-atlas/
+*.tgz
