@@ -216,6 +216,27 @@ export async function pcVoice(only) {
   }
   return done;
 }
+// the same for the AI stills: the PC makes them on Cloudflare in minutes (Kaggle for the rest)
+export async function pcRenders(only) {
+  await loadPacket();
+  const done = [];
+  for (const t of readJson(queueFile).topics.filter((t) => t.status === "active" && !t.manual && (!only || t.slug === only))) {
+    const st = readJson(path.join(STATE, t.slug, "auto.json"), null);
+    if (!st) continue;
+    const v = st.stages.renders || {};
+    const missing = v.status === "failed" && /KAGGLE login is missing/.test(v.error || "");
+    const ready = only && st.stages.photos?.status === "done" && !["done", "running"].includes(v.status);
+    if (!missing && !ready) continue;
+    console.log(`▶ ${t.slug}: AI stills on the PC (no Kaggle login in the cloud)`);
+    pull(t.slug);
+    setStage(t.slug, "renders", { status: "todo", error: null, note: "run on the PC (no Kaggle login in the cloud)" });
+    const r = spawnSync(process.execPath, [path.join(AUTO, "studio.mjs"), "run", "renders", t.slug], { cwd: ROOT, stdio: "inherit" });
+    if (r.status) { console.log(`✗ ${t.slug}: AI stills failed on the PC`); continue; }
+    pushBack(t.slug, `renders ${t.slug} (PC)`);
+    done.push(t.slug);
+  }
+  return done;
+}
 
 // ---------------------------------------------------------------- releases (bundles, scene renders, previews, finals)
 function release(slug) {
@@ -338,6 +359,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(import.met
     else if (cmd === "pull") pull(a);
     else if (cmd === "approve" || cmd === "reject") await approveCloud(a, b, cmd === "approve", process.argv.slice(5).join(" "));
     else if (cmd === "pc-voice") console.log("voice on the PC:", (await pcVoice(a)).join(", ") || "nothing to do");
+    else if (cmd === "pc-renders") console.log("AI stills on the PC:", (await pcRenders(a)).join(", ") || "nothing to do");
     else if (cmd === "render") render(a, b || "delivery", process.argv.slice(5));
     else if (cmd === "wait") console.log("✓", await waitRender(a));
     else if (cmd === "preview") console.log(preview(a));

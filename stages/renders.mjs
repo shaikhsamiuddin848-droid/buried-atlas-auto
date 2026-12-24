@@ -6,15 +6,29 @@
 import { writeFileSync, existsSync, mkdirSync, readdirSync, rmSync, readFileSync } from "node:fs";
 import { spawnSync } from "node:child_process";
 import path from "node:path";
+import { pathToFileURL } from "node:url";
 import { ROOT, CH, dirOf, readJson, writeJson, logTo, sleep, run } from "../lib.mjs";
 
 const SUFFIX = ", cinematic historical documentary still, photorealistic, warm earthy colour, soft dust in the air, 35mm, highly detailed, no text, no watermark, no identifiable people";
 const font = process.platform === "win32" ? "fontfile='C\\:/Windows/Fonts/arialbd.ttf':" : "";
-function kaggleReady() {
+export function kaggleReady() {
   const env = existsSync(path.join(ROOT, ".env")) ? readFileSync(path.join(ROOT, ".env"), "utf8") : "";
   const user = process.env.KAGGLE_USERNAME || /^KAGGLE_USERNAME=\S+/m.test(env);
   const key = process.env.KAGGLE_KEY || process.env.KAGGLE_API_TOKEN || /^KAGGLE_(KEY|API_TOKEN)=\S+/m.test(env) || existsSync(path.join(process.env.HOME || process.env.USERPROFILE || "", ".kaggle/kaggle.json")) || existsSync(path.join(process.env.HOME || process.env.USERPROFILE || "", ".kaggle/access_token"));
   return !!(user && key);
+}
+
+const IN_CLOUD = !!process.env.GITHUB_ACTIONS;
+// On the PC: Cloudflare first (seconds, free, ~60 a day for the whole network; shared code in network-auto), Kaggle only for the rest.
+async function viaCloudflare(dir, todo, want, log) {
+  const f = path.join(ROOT, "projects/network-auto/stages/cf-stills.mjs");
+  if (!todo.length || IN_CLOUD || !existsSync(f)) return todo;
+  try {
+    const { cfStills } = await import(pathToFileURL(f));
+    const m = new Set(await cfStills(dir, todo.map((r) => ({ name: r.name, prompt: `${r.prompt.replace(/\s*\|\s*/g, ", ").replace(/,?\s*no text\.?$/i, "")}${SUFFIX}` })), log)), left = todo.filter((r) => !m.has(r.name));
+    if (m.size && left.length && left.length <= want.length * 0.15) { log(`· going on without ${left.length}: ${left.map((r) => r.name).join(", ")}`); return []; }
+    return left;
+  } catch (e) { log("· Cloudflare not used: " + String(e.message).slice(0, 160)); return todo; }
 }
 
 export default async function renders(slug) {
@@ -23,8 +37,10 @@ export default async function renders(slug) {
   const aiDir = path.join(dir, "footage/ai"); mkdirSync(aiDir, { recursive: true });
   const index = readJson(path.join(dir, "footage/index.json"), []);
   const have = new Set(readdirSync(aiDir).filter((f) => f.endsWith(".png")).map((f) => f.slice(0, -4)));
-  const todo = want.filter((r) => !have.has(r.name));
+  let todo = want.filter((r) => !have.has(r.name));
   let skipped = null;
+  todo = await viaCloudflare(dir, todo, want, log);
+  if (todo.length && !kaggleReady() && IN_CLOUD) throw new Error("KAGGLE login is missing in the cloud: the PC worker (projects/network-hq/pc-worker.mjs) makes the AI stills; keep the PC on");
   if (todo.length && !kaggleReady()) { skipped = "no Kaggle login (KAGGLE_USERNAME + KAGGLE_KEY)"; log(`· ${todo.length} AI renders skipped: ${skipped}. The plan uses real photos + graphics only.`); }
   else if (todo.length) {
     const pf = path.join(dir, "work/renders.txt"); mkdirSync(path.dirname(pf), { recursive: true });
