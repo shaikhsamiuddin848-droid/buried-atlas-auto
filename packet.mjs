@@ -7,6 +7,7 @@
 import { readFileSync, writeFileSync, existsSync, readdirSync, mkdirSync } from "node:fs";
 import path from "node:path";
 import { ROOT, CH, dirOf, readJson, writeJson, setStage, loadState, rel, topicOf, words } from "./lib.mjs";
+import { useClips, clipRule, clipTag } from "./stages/clips-core.mjs";
 
 const RULES = () => readFileSync(path.join(ROOT, "channels", CH, "rules.md"), "utf8").replace(/\r/g, "");
 export const MUSIC = () => readdirSync(path.join(ROOT, "music", CH)).filter((f) => /\.mp3$/.test(f) && f !== "main.mp3").map((f) => f.replace(/\.mp3$/, ""));
@@ -155,15 +156,15 @@ function planPacket(slug) {
   const request = loadState(slug).stages.plan.request, sheets = sheetsOf(slug);
   const ch = outline.chapters || {};
   const cues = Object.keys(plan).sort().map((n) => `SCENE ${n}${ch[n] ? ` (chapter card: ${ch[n]})` : ""} (length ${plan[n].sceneSeconds}s)\n${plan[n].cues.map((c) => `  ${c[0].toFixed(2)}  ${c[1]}`).join("\n")}`).join("\n");
-  const list = index.map((x) => `${x.id} | ${x.kind === "ai" ? "AI RENDER" : "real"} | ${x.title.slice(0, 80)} | ${(x.desc || "").slice(0, 120)}${x.date ? " | " + x.date.slice(0, 10) : ""} | scene ${x.scene || "-"}`).join("\n");
+  const list = index.map((x) => `${x.id} | ${x.kind === "ai" ? "AI RENDER" : x.clip ? clipTag(x) : "real"} | ${x.title.slice(0, 80)} | ${(x.desc || "").slice(0, 120)}${x.date ? " | " + x.date.slice(0, 10) : ""} | scene ${x.scene || "-"}`).join("\n");
   return `You are the picture editor for the faceless YouTube documentary channel BURIED ATLAS (@BuriedAtlasDocs). Video: "${pub.title || slug}".
-I am attaching ${sheets.length} CONTACT SHEETS (20 numbered pictures each: cNNN = real photos from Wikimedia Commons, aNN = our AI renders). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time in seconds.
+I am attaching ${sheets.length} CONTACT SHEETS (20 numbered pictures each: cNNN = real photos from Wikimedia Commons, aNN = our AI renders, vNN = moving VIDEO CLIPS, the sheet shows one frame of each). LOOK AT EVERY PICTURE. Below: the picture list and every narration sentence with its start time in seconds.
 
 YOUR JOB: choose the picture for every sentence and return the edit plan.
 Rules:
 - At least ONE THIRD of the running time must be REAL material (cNNN photos: the site, excavation photos, finds, museum objects, plans, maps, statues/portraits of the real people). AI renders (aNN) show what no camera could: the place as it was, objects whole, cut-aways. Never show a real photo of a DIFFERENT site/object while the narration names this one; mark wrong-place, off-topic, blurry or text-heavy photos "junk" and never use them.
 - A cut every 5–7 seconds (never under 3.5 s, never over 9 s); every shot starts exactly on a sentence start time of its scene ("t" = seconds from the scene start; the first shot of each scene is t: 0). Never the same picture twice in a row; vary render / real photo / graphic; reuse a picture at most 3 times in the whole video.
-- Scene 01 = the strongest pictures for the cold open.
+${clipRule(index)}- Scene 01 = the strongest pictures for the cold open.
 - Big numbers on 4–8 key facts the narration says: on a picture beat add "num": {"big": "5,398", "unit": "OBJECTS IN ONE TOMB", "note": "short line", "to": 5398 (optional count-up, plain number)}.
 - Find card on a real photo of a key object (museum catalogue label, 3–6 per video): "find": {"name": "Gold death mask", "date": "c. 1323 BC", "place": "Valley of the Kings, Egypt", "found": "Howard Carter, 1925"} (all TRUE, from the sources).
 - Dig grid on a real site/excavation photo where the narration says where something was found: "grid": {"hi": "C2", "label": "TRENCH C2 · THE DOORWAY"}.
@@ -187,7 +188,7 @@ ANSWER WITH ONE JSON CODE BLOCK ONLY:
  "thumbs": [ { "img": "a03", "l1": "THE SHIP THAT", "hl": "CARRIED AN AGE", "side": "left", "era": "3,300 YEARS UNDER THE SEA", "pos": "60% 40%", "zoom": "118%", "size": "96" } ]
 }
 \`\`\`
-"kinds": give "real" or "junk" for EVERY cNNN photo. Include EVERY scene (${Object.keys(plan).sort().join(", ")}).
+"kinds": give "real" or "junk" for EVERY cNNN photo and vNN clip. Include EVERY scene (${Object.keys(plan).sort().join(", ")}).
 
 ========== PICTURES (id | type | title | description | date | scene it was searched for) ==========
 ${list}
@@ -235,6 +236,7 @@ async function applyPlan(slug, ans) {
   if (errs.length) throw new Error("Claude's plan was not used: " + errs.slice(0, 8).join("; ") + (errs.length > 8 ? ` (+${errs.length - 8} more)` : "") + ". Paste these errors back to Claude and ask for a corrected JSON.");
   for (const x of index) if (x.kind !== "ai" && j.kinds?.[x.id]) x.kind = j.kinds[x.id] === "junk" ? "junk" : "real";
   writeJson(path.join(d, "footage/index.json"), index);
+  useClips(j.scenes, plan, index);
   const pub = readJson(path.join(d, "publish.json"), {});
   writeJson(path.join(d, "edit.json"), { scenes: j.scenes, music: j.music || [], thumbs: (j.thumbs || []).filter((t) => ids.has(t.img)).slice(0, 3), title: j.title || null, by: "Claude", titleText: pub.title });
   const { buildScenes } = await import("./build-scenes.mjs");
