@@ -2,13 +2,29 @@
  "slug": "maya-lidar",
  "stages": {
   "research": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-25T08:30:25.690Z",
+   "at": "2026-12-25T08:33:50.028Z",
+   "result": {
+    "sources": 7,
+    "facts": false
+   },
+   "seconds": 203
   },
   "script": {
-   "status": "todo"
+   "status": "done",
+   "error": null,
+   "started": "2026-12-25T08:33:50.029Z",
+   "at": "2026-12-25T08:33:51.188Z",
+   "result": {
+    "byClaude": true
+   },
+   "seconds": 0
   },
   "factcheck": {
-   "status": "todo"
+   "status": "waiting",
+   "at": "2026-12-25T08:33:51.189Z"
   },
   "approve_script": {
    "status": "todo"
@@ -42,5 +58,5 @@
   }
  },
  "log": [],
- "updated": "2026-12-25T08:29:44.194Z"
+ "updated": "2026-12-25T08:33:51.189Z"
 }

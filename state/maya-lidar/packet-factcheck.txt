@@ -1,0 +1,1124 @@
+You are the writer and fact checker for the faceless YouTube documentary channel BURIED ATLAS (@BuriedAtlasDocs): voiceover-only films about the archaeological finds that rewrote history: lost cities, sealed tombs, shipwrecks, decoded scripts, and HOW they were found.
+TOPIC: Maya LiDAR survey (PACUNAM 2018, Valeriana 2024)
+ANGLE: airborne LiDAR stripped the Guatemalan and Mexican jungle and revealed tens of thousands of structures, causeways and whole cities (PACUNAM 2018, Canuto/Estrada-Belli; Valeriana in Campeche 2024, Auld-Thomas); what it changed about how many Maya lived there
+WORKING TITLE: The Lost Maya Cities Lasers Found Under the Jungle
+Below: the channel rules, and the RAW SOURCES (Wikipedia + the excavation reports, papers, museum and university pages they cite).
+
+YOUR JOB: write the full narration of a 25–30 minute documentary, using ONLY facts in the RAW SOURCES.
+- 16–24 scenes (aim 20). Each scene = ONE paragraph of spoken narration, ~180–230 words; the last scene ~90 words. TOTAL 3,600–4,600 words (Bill reads ~150 words a minute: 4,000 words ≈ 27 min). Never pad: if the story runs out, add a second discovery thread from the sources.
+- Structure: cold open (first 30 s: the moment of discovery or the object in the hand + ONE impossible true fact + the question; no greeting) → the place as it was (second person allowed: "If you walked through this gate in 1400 BCE…", built only from what the excavations show) → how it was found (first clue → the people → the dig / scan / dive / decipherment → the publication, real archaeologists named) → what it changed ("we were wrong about…": old idea vs new evidence; where archaeologists still argue, give both sides) → what is still unknown / today's stake (looting, climate, a new season, an unread text) → a quiet memorable last line (at most one short subscribe line).
+- A fresh question or reveal every 2–3 minutes. Every number, date, name and quote must be in the sources; "archaeologists think" / "the evidence suggests" where it is not settled; dates with "around/about" when they are ranges. No "ancient aliens" / lost super-race / Atlantis claims except to show what the evidence says. Human remains described with respect. No invented quotes, people or details. Attribute papers by lead author + year.
+- American spelling; miles/feet first with metric after; dates read naturally ("around thirteen hundred BC" / "in 1922"), BC/AD or BCE/CE consistently; numbers written the way they are read aloud. No lists, headings, stage directions or source tags inside the narration.
+- Title: ≤ 60 characters, honest curiosity ("The Lost City ___ Found Under ___", "What They Found Inside ___", "We Finally Read ___", "The ___ That Rewrote ___", "Why ___ Vanished"); never SHOCKING / BREAKING / UNREAL / "archaeologists are terrified" / aliens / ALL CAPS / emoji.
+- CHAPTERS: 5–8 chapter cards ("TRENCH I…"), each starting at a scene (not scene 1), with a 1–4 word name.
+- PHOTOS: per scene 2–4 short Wikimedia Commons search phrases for REAL material of what that scene says (the site, excavation photos, the finds, museum objects, site plans, period maps, LiDAR/scan images; real historical people only as statues, portraits, coins, reliefs or archive photos; never a different site posing as this one).
+- RENDERS: 35–60 photoreal AI stills (Kaggle FLUX, 16:9) for what no camera could film: the city/ship/tomb as it was, objects whole and new, cut-aways of tombs and wrecks, the moment of an event, the dig at night. NEVER a real or named person (no pharaohs, kings, queens, emperors, archaeologists, divers' faces); anonymous ancient people only small, as silhouettes or from behind ("no faces"). Prompt style: "<subject>, <setting>, <light>, cinematic historical documentary still, photorealistic, warm earthy colour, soft dust in the air, highly detailed, no text". Name = short-kebab-case.
+- SOURCES: the papers/agency pages the video relies on, as they should appear in the YouTube description ("Lead author et al. YEAR, Journal (what it showed): URL"), 6–14 lines, URLs taken from the sources.
+
+ANSWER IN EXACTLY THIS FORMAT (plain text, nothing before or after, keep the <<< >>> markers):
+<<<TITLE>>>
+the title
+<<<ALT TITLES>>>
+3 other honest titles, one per line
+<<<HOOK>>>
+two sentences for the description (no clickbait)
+<<<TAGS>>>
+10–15 YouTube search tags, comma separated
+<<<CHAPTERS>>>
+2 | CHAPTER NAME
+5 | CHAPTER NAME
+(one line per chapter: first scene number | name)
+<<<PHOTOS>>>
+1: phrase; phrase; phrase
+2: …
+(one line per scene)
+<<<RENDERS>>>
+1 | short-name | prompt
+1 | other-name | prompt
+(scene number | name | prompt; 35–60 lines)
+<<<SOURCES>>>
+- Author et al. YEAR, Journal (what it showed): https://…
+<<<SCENE 1: short scene title>>>
+narration paragraph
+<<<SCENE 2: short scene title>>>
+narration paragraph
+… (every scene)
+<<<FACTCHECK>>>
+- which source supports each key number/date/claim (e.g. "S3: sealed around 1323 BC"), what you changed from the draft and why, and what you left out because sources disagree
+
+========== CHANNEL RULES ==========
+# Buried Atlas: channel rules
+
+Faceless archaeology-discovery channel, set up 2026-12-11 (second "like Deep Time" channel; same format and the same
+semi-automatic pipeline in `projects/buried-atlas-auto/`). Read `profile.json` first.
+
+## Lane (keep it separate)
+- **Buried Atlas = the human past found by archaeology**, from the first towns (~10,000 BCE) to ~1700 CE: lost cities,
+  sealed tombs, shipwrecks, hoards, decoded scripts, vanished civilisations, and above all **how they were found** (the dig,
+  the LiDAR flight, the muon or CT scan, the diver, the satellite, the codebreaker).
+- Not here: Earth's deep past, fossils, human evolution and early humans (Deep Time); strange places as they are today
+  (Strange Earth, which already did Göbekli Tepe, Derinkuyu, the Paris catacombs, Nazca); geopolitics and megaprojects
+  (Decoded Planet, Mega Machines); survival stories (Last Light, Dernier Souffle); animals and nature (the other discovery
+  channel). If a topic sits on two lists, make it on one channel only (check the other `topics.md` first).
+- No "ancient aliens", lost super-race, Atlantis-as-fact or "mainstream archaeology is hiding it" angles. Fringe claims may be
+  mentioned only to show what the evidence actually says.
+
+## Format (fixed)
+- **Voiceover only.** No AI avatar, presenter, talking head or split-screen host.
+- **25–35 min**, script **3,000–5,000 words** (aim ~4,000). Never pad: if the story runs out, add a second find or a
+  second excavation season, not filler.
+- 1920×1080, warm wise American narrator (ai33 **Bill**, see profile), steady premium pace, a cut every **5–7 s**.
+- One video a week at most; quality over quantity.
+
+## Script structure
+1. **Cold open (0:00–0:30)**: the moment of discovery or the object in the hand + one "impossible" true fact + the question.
+   No "Welcome to Buried Atlas", no channel intro, no "in this video".
+2. **The world as it was**: the place alive (second person allowed: "If you walked through this gate in 1400 BCE…"),
+   built only from what the excavations show.
+3. **How it was found**: the discovery story in order (first clue → the people → the dig / scan / dive / decipherment →
+   the publication). Real archaeologists and historical people are named and quoted only from their reports, letters,
+   interviews or inscriptions; they are never AI-drawn.
+4. **What it changed** ("we were wrong about…"): the old idea vs the new evidence; where archaeologists still argue, both sides.
+5. **What is still unknown / today's stake**: looting, climate threat, a new season, a new scan, an unread text. End on a
+   quiet, memorable line, then a one-line subscribe ask at most.
+- 5–8 chapters, each with a TRENCH chapter card. Every 2–3 min a fresh question or reveal.
+- **Every claim true and sourced** (excavation report, paper, museum, university). Dates checked twice and given with
+  "around / about" where they are ranges. "Archaeologists think / the evidence suggests" where it isn't settled.
+  No made-up quotes, no invented inscriptions or translations.
+- Respect for the dead: human remains are shown only as museums/excavators published them, never sensationally; no
+  close-ups of mummified faces as thumbnails.
+- AI text via OmniRoute (`npm run llm`) is a draft only; Claude checks every fact and line against these rules.
+
+## Titles
+- Honest curiosity, short (≤ ~60 chars). Formats:
+  - "The Lost City Lasers Found Under the Jungle"
+  - "What They Found Inside the Sealed Tomb"
+  - "We Finally Read the Script No One Could Read"
+  - "The Shipwreck That Rewrote Bronze Age History"
+  - "Why the Indus Cities Were Abandoned"
+- **Never**: SHOCKING, BREAKING, UNREAL, "archaeologists are terrified", "they don't want you to know", aliens, all caps,
+  emoji, fake urgency, claims the video doesn't prove.
+
+## Thumbnails
+- One big cinematic visual: the find (a real striking object/site photo) or a photoreal reconstruction of the site; warm
+  umber edges.
+- **2–4 words** in **DM Serif Display** (papyrus white, one word in lapis blue); optional tiny Red Hat Mono tag ("3,000 YEARS
+  UNDERWATER").
+- No arrows, red circles, news bars, logos, shocked faces, real people (no AI faces, no mummy faces). Premium and quiet.
+- Make 3 options per video; the user picks (YouTube Test & Compare).
+
+## Visuals
+- **At least a third real material**: site and excavation photos, artifacts, museum objects, LiDAR/scan images, period maps,
+  site plans (`npm run archive`, museum CC0 open access; credits in `projects/buried-atlas/<video>/footage/credits.json`).
+- **AI renders** (`npm run kaggle`) for what no camera saw: the city alive, the ship before it sank, the tomb sealed, objects
+  whole, cut-aways. Photoreal, documentary framing, built from the reports. Tag **AI RECONSTRUCTION** small in a corner.
+- **Never AI-generate a real person** (pharaohs, kings, archaeologists, anyone named). Anonymous townspeople only small,
+  from behind or as silhouettes, never presented as a specific individual. Real people come from statues, portraits,
+  coins, reliefs and archive photos.
+- Stock (`npm run footage`) only when it honestly matches what is said (generic desert, jungle, sea); never stock of a
+  different site posing as the real one.
+- No fake news bars, LIVE tags, broadcaster or museum logos over footage.
+- Vary shot types: site photo, artifact close-up, render, map/plan, dig grid, scan sweep, dateline, find card, big number.
+
+## Look (must stay distinct, see `channels/STYLES.md`)
+- Colours: umber, trench brown, papyrus white, dust; **lapis blue** accent; terracotta only for destruction/danger moments.
+- Fonts: DM Serif Display (titles, chapter names), Source Sans 3 (text), Red Hat Mono (dates, numbers, catalogue data).
+- Signature graphics (kit `graphics/assets/buried-atlas/ba.js`): **find card**, **dig grid**, **scan sweep**, **dateline**
+  (BCE | CE ruler), **TRENCH** chapter cards, lapis count-ups.
+- Never reuse another channel's cards: no Deep Time era strip / LAYER cards / Cinzel, no DOC cards, no Strange Earth pin
+  tags/parchment, no Last Light CHAPTER cards, no Impact Desk paper.
+
+## Audio
+- Voice: ai33 Bill (`elevenlabs_pqHfZKP75CvOlQylNhV4`), speed 0.95. Check credits before voicing a 4,000-word script.
+- Music: own set in `music/buried-atlas/` (ancient ambience / low mystery / slow wonder), −20 dB under voice, switch per
+  chapter with 4 s crossfades. Licensed only (Kevin MacLeod CC BY with credit, or Epidemic Sound when it works).
+- Light SFX only (wind, sand, water, a trowel on stone) under renders; no whooshes on every cut.
+- Final loudness −14 LUFS; captions `.srt` delivered with the video.
+
+## Publishing
+- Description < 5,000 characters: 2-line hook (no clickbait), chapters, sources (excavation reports/papers with year,
+  museums, universities), AI disclosure + footer from profile.json; full photo credits as pinned comments if they don't fit.
+- Tick YouTube's "altered or synthetic content" box when AI renders are realistic.
+
+
+========== RAW SOURCES ==========
+### SOURCE S1: Maya civilization
+https://en.wikipedia.org/wiki/Maya_civilization
+
+Maya civilization
+https://en.wikipedia.org/wiki/Maya_civilization
+
+The Maya civilization () was a Mesoamerican civilization that existed from antiquity to the early modern period. Known by its ancient temples and glyphs (script), the civilization is also noted for its art, architecture, mathematics, calendar, and astronomical system. The Maya script is the most sophisticated and highly developed writing system in the pre-Columbian Americas.
+The Maya civilization developed in the Maya Region, an area that today comprises southeastern Mexico, all of Guatemala and Belize, and the western portions of Honduras and El Salvador. Today, their descendants, known collectively as the Maya, number well over 6 million individuals, speak more than twenty-eight surviving Mayan languages, and reside in nearly the same area.
+The Archaic period, before 2000 BC, saw the first developments in agriculture and the earliest villages. The Preclassic period (c. 2000 BC to 250 AD) saw the establishment of the first complex societies in the Maya region, and the cultivation of the staple crops of the Maya diet, including maize, beans, squashes, and chili peppers. The first Maya cities developed around 750 BC. In the Late Preclassic, a number of large cities developed in the Petén Basin, and the city of Kaminaljuyu rose to prominence in the Guatemalan Highlands. Beginning around 250 AD, the Classic period is largely defined as when the Maya were raising sculpted monuments with Long Count dates. This period saw the Maya develop many city-states linked by a complex trade network. In the Maya Lowlands two great rivals, the cities of Tikal and Calakmul, became powerful. The Classic period also saw the intrusive intervention of the central Mexican city of Teotihuacan in Maya dynastic politics. In the 9th century, there was a widespread political collapse in the central Maya region, resulting in civil wars, the abandonment of cities, and a northward shift of population. 
+The Postclassic period saw the rise of the city Chichen Itza in the north, and the expansion of the aggressive Kʼicheʼ kingdom in the Guatemalan Highlands. In the 16th century, the Spanish Empire colonized the Mesoamerican region, and a lengthy series of campaigns saw the fall of Nojpetén, the last Maya city, in 1697. Rule during the Classic period centred on the concept of the "divine king", who was thought to act as a mediator between mortals and the supernatural realm. Kingship was usually (but not exclusively) patrilineal, and power normally passed to the eldest son. A prospective king was expected to be a successful war leader as well as a ruler. Closed patronage systems were the dominant force in Maya politics, although how patronage affected the political makeup of a kingdom varied from city-state to city-state. By the Late Classic period, the aristocracy had grown in size, reducing the previously exclusive power of the king. The Maya developed sophisticated art forms, interlocking ritual calendars, and a system of hieroglyphic writing which they used to record their history and ritual knowledge. As part of their religion, the Maya practised human sacrifice.
+
+
+== Etymology ==
+"Maya" is a modern term used to refer collectively to the various peoples that inhabited this area, as Maya peoples have not had a sense of a common ethnic identity or political unity for the vast majority of their history. Early Spanish and Mayan-language colonial sources in the Yucatán Peninsula used the term "Maya" to denote both the language spoken by the Yucatec Maya and the area surrounding the then-abandoned city of Mayapán.  The term "Maya" was derived from the city of Mayapán.  Some colonial Mayan-language sources also used "Maya" to refer to other Maya groups, sometimes pejoratively in reference to Maya groups more resistant to Spanish rule.
+
+
+== Geography ==
+
+The Maya civilization occupied a wide territory that included southeastern Mexico and northern Central America. This area included the entire Yucatán Peninsula and all of the territory now in the modern countries of Guatemala and Belize, as well as the western portions of Honduras and El Salvador. Most of the peninsula is formed by a vast plain with few hills or mountains and a generally low coastline. The territory of the Maya covered a third of Mesoamerica, and the Maya were engaged in a dynamic relationship with neighbouring cultures that included the Olmecs, Mixtecs, Teotihuacan, and Aztecs. During the Early Classic period, the Maya cities of Tikal and Kaminaljuyu were key Maya foci in a network that extended into the highlands of central Mexico; there was a strong Maya presence at the Tetitla compound of Teotihuacan. The Maya city of Chichen Itza and the distant Toltec capital of Tula had an especially close relationship.
+The Petén region consists of densely forested low-lying limestone plain; a chain of fourteen lakes runs across the central drainage basin of Petén. To the south the plain gradually rises towards the Guatemalan Highlands. The dense Maya forest covers northern Petén and Belize, most of Quintana Roo, southern Campeche, and a portion of the south of Yucatán state. Farther north, the vegetation turns to lower forest consisting of dense scrub.
+The littoral zone of Soconusco lies to the south of the Sierra Madre de Chiapas, and consists of a narrow coastal plain and the foothills of the Sierra Madre. The Maya highlands extend eastwards from Chiapas into Guatemala, reaching their highest in the Sierra de los Cuchumatanes. Their major pre-Columbian population centres were in the largest highland valleys, such as the Valley of Guatemala and the Quetzaltenango Valley. In the southern highlands, a belt of volcanic cones runs parallel to the Pacific coast. The highlands extend northwards into Verapaz, and gradually descend to the east.
+
+
+== History ==
+
+The history of Maya civilization is divided into three principal periods: the Preclassic, Classic, and Postclassic. These were preceded by the Archaic Period, during which the first settled villages and early developments in agriculture emerged. Modern scholars regard these periods as arbitrary divisions of Maya chronology, rather than indicative of cultural evolution or decline. Definitions of the start and end dates of period spans can vary by as much as a century, depending on the author.
+
+
+=== Preclassic period (c. 2000 BC – 250 AD) ===
+
+The Maya developed their first civilization in the Preclassic period. Scholars continue to discuss when this era of Maya civilization began. Maya occupation at Cuello (modern Belize) has been carbon dated to around 2600 BC. Settlements were established around 1800 BC in the Soconusco region of the Pacific coast, and the Maya were already cultivating the staple crops of maize, beans, squash, and chili pepper. This period was characterized by sedentary communities and the introduction of pottery and fired clay figurines.
+During the Middle Preclassic Period, small villages began to grow to form cities. Nakbe in the Petén department of Guatemala is the earliest well-documented city in the Maya lowlands, where large structures have been dated to around 750 BC. The northern lowlands of Yucatán were widely settled by the Middle Preclassic. By approximately 400 BC, early Maya rulers were raising stelae. A developed script was already being used in Petén by the 3rd century BC. In the Late Preclassic Period, the enormous city of El Mirador grew to cover approximately 16 square kilometres (6.2 sq mi). Although not as large, Tikal was already a significant city by around 350 BC.
+In the highlands, Kaminaljuyu emerged as a principal centre in the Late Preclassic. Takalik Abaj and Chocolá were two of the most important cities on the Pacific coastal plain, and Komchen grew to become an important site in northern Yucatán. The Late Preclassic cultural florescence collapsed in the 1st century AD and many of the great Maya cities of the epoch were abandoned; the cause of this collapse is unknown.
+
+
+=== Classic period (c. 250–900 AD) ===
+
+The Classic period is largely defined as the period during which the lowland Maya raised dated monuments using the Long Count calendar. This period marked the peak of large-scale construction and urbanism, the recording of monumental inscriptions, and demonstrated significant intellectual and artistic development, particularly in the southern lowland regions. The Classic period Maya political landscape has been likened to that of Renaissance Italy or Classical Greece, with multiple city-states engaged in a complex network of alliances and enmities. The largest cities had 50,000 to 120,000 people and were linked to networks of subsidiary sites.
+During the Early Classic, cities throughout the Maya region were influenced by the great metropolis of Teotihuacan in the distant Valley of Mexico. In AD 378, Teotihuacan decisively intervened at Tikal and other nearby cities, deposed their rulers, and installed a new Teotihuacan-backed dynasty. This intervention was led by Siyaj Kʼakʼ ("Born of Fire"), who arrived at Tikal in early 378. The king of Tikal, Chak Tok Ichʼaak I, died on the same day, suggesting a violent takeover. A year later, Siyaj Kʼakʼ oversaw the installation of a new king, Yax Nuun Ahiin I. This led to a period of political dominance when Tikal became the most powerful city in the central lowlands.
+Tikal's great rival was Calakmul, another powerful city in the Petén Basin. Tikal and Calakmul both developed extensive systems of allies and vassals; lesser cities that entered one of these networks gained prestige from their association with the top-tier city, and maintained peaceful relations with members of the network. Tikal and Calakmul engaged in the manoeuvering of their alliance networks against each other. At various points during the Classic period, one or other of these powers would gain a strategic victory over its great rival, resulting in respective periods of florescence and decline.
+
+In 629, Bʼalaj Chan Kʼawiil, a son of the Tikal king Kʼinich Muwaan Jol II, was sent to found a new city at Dos Pilas, in the Petexbatún region, apparently as an outpost to extend Tikal's power beyond the reach of Calakmul. For the next two decades he fought loyally for his brother and overlord at Tikal. In 648, king Yuknoom Chʼeen II of Calakmul captured Balaj Chan Kʼawiil. Yuknoom Chʼeen II then reinstated Balaj Chan Kʼawiil upon the throne of Dos Pilas as his vassal. He thereafter served as a loyal ally of Calakmul.
+In the southeast, Copán was the most important city. Its Classic-period dynasty was founded in 426 by Kʼinich Yax Kʼukʼ Moʼ. The new king had strong ties with central Petén and Teotihuacan. Copán reached the height of its cultural and artistic development during the rule of Uaxaclajuun Ubʼaah Kʼawiil, who ruled from 695 to 738. His reign ended catastrophically when he was captured by his vassal, king Kʼakʼ Tiliw Chan Yopaat of Quiriguá. The captured lord of Copán was taken back to Quiriguá and was decapitated in a public ritual. It is likely that this coup was backed by Calakmul, in order to weaken a powerful ally of Tikal. Palenque and Yaxchilan were the most powerful cities in the Usumacinta region. In the highlands, Kaminaljuyu in the Valley of Guatemala was already a sprawling city by 300. In the north of the Maya area, Coba was the most important capital.
+
+
+==== Classic Maya collapse ====
+
+During the 9th century AD, the central Maya region suffered major political collapse, marked by the abandonment of cities, the ending of dynasties, and a northward shift in activity. No universally accepted theory explains this collapse, but it likely had a combination of causes, including endemic internecine warfare, overpopulation resulting in severe environmental degradation, and drought. During this period, known as the Terminal Classic, the northern cities of Chichen Itza and Uxmal showed increased activity. Major cities in the northern Yucatán Peninsula were inhabited long after the cities of the southern lowlands ceased to raise monuments.
+Classic Maya social organization was based on the ritual authority of the ruler, rather than central control of trade and food distribution. This model was poorly structured to respond to changes, because the ruler's actions were limited by tradition to such activities as construction, ritual, and warfare. This only served to exacerbate systemic problems. By the 9th and 10th centuries, this resulted in collapse of this system of rulership. In the northern Yucatán, individual rule was replaced by a ruling council formed from elite lineages. In the southern Yucatán and central Petén, kingdoms declined; in western Petén and some other areas, the changes were catastrophic and resulted in the rapid depopulation of cities. Within a couple of generations, large swathes of the central Maya area were all but abandoned. Both the capitals and their secondary centres were generally abandoned within a period of 50 to 100 years. One by one, cities stopped sculpting dated monuments; the last Long Count date was inscribed at Toniná in 909. Stelae were no longer raised, and squatters moved into abandoned royal palaces. Mesoamerican trade routes shifted and bypassed Petén.
+
+
+=== Postclassic period (c. 950–1539 AD) ===
+
+Although much reduced, a significant Maya presence remained into the Postclassic period after the abandonment of the major Classic period cities; the population was particularly concentrated near permanent water sources. Unlike during previous cycles of contraction, abandoned lands were not quickly resettled in the Postclassic. Activity shifted to the northern lowlands and the Maya Highlands; this may have involved migration from the southern lowlands, because many Postclassic Maya groups had migration myths. Chichen Itza and its Puuc neighbours declined dramatically in the 11th century, and this may represent the final episode of Classic Period collapse. After the decline of Chichen Itza, the Maya region lacked a dominant power until the rise of the city of Mayapan in the 12th century. New cities arose near the Caribbean and Gulf coasts, and new trade networks were formed.
+The Postclassic Period was marked by changes from the preceding Classic Period. The once-great city of Kaminaljuyu in the Valley of Guatemala was abandoned after continuous occupation of almost 2,000 years. Across the highlands and neighbouring Pacific coast, cities came to occupy more-easily defended hilltop locations surrounded by deep ravines, with ditch-and-wall defences sometimes supplementing the natural terrain. One of the most important cities in the Guatemalan Highlands at this time was Qʼumarkaj, the capital of the aggressive Kʼicheʼ kingdom. The government of Maya states, from the Yucatán to the Guatemalan highlands, was often organized as joint rule by a council. However, in practice one member of the council could act as a supreme ruler, while the other members served him as advisors.
+
+Mayapan was abandoned around 1448, after a period of political, social and environmental turbulence that in many ways echoed the Classic period collapse in the southern Maya region. The city's abandonment initiated a protracted era of endemic warfare, disease, and severe climatic disruptions across the Yucatán Peninsula, which ultimately subsided shortly before Spanish contact in 1511. Even without a dominant regional capital, the early Spanish explorers reported wealthy coastal cities and thriving marketplaces. During the Late Postclassic, the Yucatán Peninsula was divided into a number of independent provinces that shared a common culture but varied in internal sociopolitical organization. On the eve of the Spanish conquest, the highlands of Guatemala were dominated by several powerful Maya states. The Kʼicheʼ had carved out a small empire covering a large part of the western Guatemalan Highlands and the neighbouring Pacific coastal plain. However, in the decades before the Spanish conquest the Kaqchikel kingdom had been steadily eroding the kingdom of the Kʼicheʼ.
+
+
+=== Contact period and Spanish conquest (1511–1697 AD) ===
+
+In 1511, a Spanish caravel was wrecked in the Caribbean, and about a dozen survivors made landfall on the coast of Yucatán. They were seized by a Maya lord, and most were sacrificed, although two escaped. From 1517 to 1519, three separate Spanish expeditions explored the Yucatán coast, and engaged in a number of battles with the Maya inhabitants. After the Aztec capital Tenochtitlan fell to the Spanish in 1521, Hernán Cortés despatched Pedro de Alvarado to Guatemala with 180 cavalry, 300 infantry, 4 cannons, and thousands of allied warriors from central Mexico; they arrived in Soconusco in 1523. The Kʼicheʼ capital, Qʼumarkaj, fell to Alvarado in 1524. Shortly afterwards, the Spanish were invited as allies into Iximche, the capital city of the Kaqchikel Maya. Good relations did not last, due to excessive Spanish demands for gold as tribute, and the city was abandoned a few months later. This was followed by the fall of Zaculeu, the Mam Maya capital, in 1525. Francisco de Montejo and his son, Francisco de Montejo the Younger, launched a long series of campaigns against the polities of the Yucatán Peninsula in 1527, and finally completed the conquest of the northern portion of the peninsula in 1546. This left only the Maya kingdoms of the Petén Basin independent. In 1697, Martín de Ursúa launched an assault on the Itza capital Nojpetén and the last independent Maya city fell to the Spanish.
+
+
+=== Persistence of Maya culture ===
+
+The Spanish conquest stripped away most of the defining features of Maya civilization. However, many Maya villages remained remote from Spanish colonial authority, and for the most part continued to manage their own affairs. Maya communities and the nuclear family maintained their traditional day-to-day life. The basic Mesoamerican diet of maize and beans continued, although agricultural output was improved by the introduction of steel tools. Traditional crafts such as weaving, ceramics, and basketry continued to be practised. Community markets and trade in local products continued long after the conquest. At times, the colonial administration encouraged the traditional economy in order to extract tribute in the form of ceramics or cotton textiles, although these were usually made to European specifications. Maya beliefs and language proved resistant to change, despite vigorous efforts by Catholic missionaries. The 260-day tzolkʼin ritual calendar continues in use in modern Maya communities in the highlands of Guatemala and Chiapas, and millions of Mayan-language speakers inhabit the territory in which their ancestors developed their civilization.
+
+
+=== Investigation of Maya civilization ===
+
+The agents of the Catholic Church wrote detailed accounts of the Maya, in support of their efforts at Christianization, and absorption of the Maya into the Spanish Empire. This was followed by various Spanish priests and colonial officials who left descriptions of ruins they visited in Yucatán and Central America. In 1839, American traveller and writer John Lloyd Stephens set out to visit a number of Maya sites with English architect and draftsman Frederick Catherwood. Their illustrated accounts of the ruins sparked strong popular interest, and brought the Maya to world attention. The later 19th century saw the recording and recovery of ethnohistoric accounts of the Maya, and the first steps in deciphering Maya hieroglyphs.
+The final two decades of the 19th century saw the birth of modern scientific archaeology in the Maya region, with the meticulous work of Alfred Maudslay and Teoberto Maler. By the early 20th century, the Peabody Museum was sponsoring excavations at Copán and in the Yucatán Peninsula. In the first two decades of the 20th century, advances were made in deciphering the Maya calendar, and identifying deities, dates, and religious concepts. Since the 1930s, archaeological exploration increased dramatically, with large-scale excavations across the Maya region.
+
+In the 1960s, Mayanist J. Eric S. Thompson promoted the ideas that Maya cities were essentially vacant ceremonial centres serving a dispersed population in the forest, and that the Maya civilization was governed by peaceful astronomer-priests. These ideas began to collapse with major advances in the decipherment of the script in the late 20th century, pioneered by Heinrich Berlin, Tatiana Proskouriakoff, and Yuri Knorozov. With breakthroughs in understanding of Maya script since the 1950s, the texts revealed the warlike activities of the Classic Maya kings, undermining the view of the Maya as peaceful.
+
+
+== Politics ==
+Unlike the Aztecs and the Inca, the Maya political system never integrated the entire Maya cultural area into a single state or empire. Rather, throughout its history, the Maya area contained a varying mix of political complexity that included both states and chiefdoms. These polities fluctuated greatly in their relationships with each other and were engaged in a complex web of rivalries, periods of dominance or submission, vassalage, and alliances. At times, different polities achieved regional dominance, such as Calakmul, Caracol, Mayapan, and Tikal. The first reliably evidenced polities formed in the Maya lowlands in the 9th century BC.
+During the Late Preclassic, the Maya political system coalesced into a theopolitical form, where elite ideology justified the ruler's authority, and was reinforced by public display, ritual, and religion. The divine king was the centre of political power, exercising ultimate control over administrative, economic, judicial, and military functions. The divine authority invested within the ruler was such that the king was able to mobilize both the aristocracy and commoners in executing huge infrastructure projects, apparently with no police force or standing army. Some polities engaged in a strategy of increasing administration, and filling administrative posts with loyal supporters rather than blood relatives. Within a polity, mid-ranking population centres would have played a key role in managing resources and internal conflict.
+The Maya political landscape was highly complex and Maya elites engaged in political intrigue to gain economic and social advantage over neighbours. In the Late Classic, some cities established a long period of dominance over other large cities, such as the dominance of Caracol over Naranjo for half a century. In other cases, loose alliance networks were formed around a dominant city. Border settlements, usually located about halfway between neighbouring capitals, often switched allegiance over the course of their history, and at times acted independently. Dominant capitals exacted tribute in the form of luxury items from subjugated population centres. Political power was reinforced by military power, and the capture and humiliation of enemy warriors played an important part in elite culture. An overriding sense of pride and honour among the warrior aristocracy could lead to extended feuds and vendettas, which caused political instability and the fragmentation of polities.
+
+
+== Society ==
+
+From the Early Preclassic, Maya society was sharply divided between the elite and commoners. As population increased over time, various sectors of society became increasingly specialized, and political organization increasingly complex. By the Late Classic, when populations had grown enormously and hundreds of cities were connected in a complex web of political hierarchies, the wealthy segment of society multiplied. A middle class may have developed that included artisans, low ranking priests and officials, merchants, and soldiers. Commoners included farmers, servants, labourers, and slaves. According to indigenous histories, land was held communally by noble houses or clans. Such clans held that the land was the property of the ancestors, and ties between the land and the ancestors were reinforced by the burial of the dead within residential compounds.
+
+
+=== King and court ===
+
+Classic Maya rule was centred in a royal culture that was displayed in all areas of Classic Maya art. The king was the supreme ruler and held a semi-divine status that made him the mediator between the mortal realm and that of the gods. From very early times, kings were specifically identified with the young maize god, whose gift of maize was the basis of Mesoamerican civilization. Maya royal succession was patrilineal, and royal power only passed to queens when doing otherwise would result in the extinction of the dynasty. Typically, power was passed to the eldest son. A young prince was called a chʼok ("youth"), although this word later came to refer to nobility in general. The royal heir was called bʼaah chʼok ("head youth"). Various points in the prince's childhood were marked by ritual; the most important was a bloodletting ceremony at age five or six. Although being of the royal bloodline was of utmost importance, the heir also had to be a successful war leader, as demonstrated by taking of captives. The enthronement of a new king was a highly elaborate ceremony, involving a series of separate acts that included enthronement upon a jaguar-skin cushion, human sacrifice, and receiving the symbols of royal power, such as a headband bearing a jade representation of the so-called "jester god", an elaborate headdress adorned with quetzal feathers, and a sceptre representing the god Kʼawiil.
+Maya political administration, based around the royal court, was not bureaucratic in nature. Government was hierarchical, and official posts were sponsored by higher-ranking members of the aristocracy; officials tended to be promoted to higher levels of office over their lives. Officials are referred to as being "owned" by their sponsor, and this relationship continued even after the death of the sponsor. The Maya royal court was a vibrant and dynamic political institution. There was no universal structure for the Maya royal court, instead each polity formed a royal court that was suited to its own individual context. A number of royal and noble titles have been identified by epigraphers translating Classic Maya inscriptions. Ajaw is usually translated as "lord" or "king". In the Early Classic, an ajaw was the ruler of a city. Later, with increasing social complexity, the ajaw was a member of the ruling class and a major city could have more than one, each ruling over different districts. Paramount rulers distinguished themselves from the extended nobility by prefixing the word kʼuhul to their ajaw title. A kʼuhul ajaw was "divine lord", originally confined to the kings of the most prestigious and ancient royal lines. Kalomte was a royal title, whose exact meaning is not yet deciphered, but it was held only by the most powerful kings of the strongest dynasties. It indicated an overlord, or high king, and was only in use during the Classic period. By the Late Classic, the absolute power of the kʼuhul ajaw had weakened, and the political system had diversified to include a wider aristocracy, that by this time may well have expanded disproportionately.
+
+A sajal was ranked below the ajaw, and indicated a subservient lord. A sajal would be lord of a second- or third-tier site, answering to an ajaw, who may himself have been subservient to a kalomte. A sajal would often be a war captain or regional governor, and inscriptions often link the sajal title to warfare; they are often mentioned as the holders of war captives. Sajal meant "feared one". The titles of ah tzʼihb and ah chʼul hun are both related to scribes. The ah tzʼihb was a royal scribe, usually a member of the royal family; the ah chʼul hun was the Keeper of the Holy Books, a title that is closely associated with the ajaw title, indicating that an ajaw always held the ah chʼul hun title simultaneously. Other courtly titles, the functions of which are not well understood, were yajaw kʼahk' ("Lord of Fire"), tiʼhuun and ti'sakhuun. These last two may be variations on the same title, and Mark Zender has suggested that the holder of this title may have been the spokesman for the ruler. Courtly titles are overwhelmingly male-oriented, and in those relatively rare occasions where they are applied to a woman, they appear to be used as honorifics for female royalty. Titled elites were often associated with particular structures in the hieroglyphic inscriptions of Classic period cities, indicating that such office holders either owned that structure, or that the structure was an important focus for their activities. A lakam, or standard-bearer, was possibly the only non-elite post-holder in the royal court. The lakam was only found in larger sites, and they appear to have been responsible for the taxation of local districts.
+Different factions may have existed in the royal court. The kʼuhul ahaw and his household would have formed the central power-base, but other important groups were the priesthood, the warrior aristocracy, and other aristocratic courtiers. Where ruling councils existed, as at Chichen Itza and Copán, these may have formed an additional faction. Rivalry between different factions would have led to dynamic political institutions as compromises and disagreements were played out. In such a setting, public performance was vital. Such performances included ritual dances, presentation of war captives, offerings of tribute, human sacrifice, and religious ritual.
+
+
+=== Commoners ===
+Commoners are estimated to have comprised over 90% of the population, but relatively little is known about them. Their houses were generally constructed from perishable materials, and their remains have left little trace in the archaeological record. Some commoner dwellings were raised on low platforms, and these can be identified, but an unknown quantity of commoner houses were not. Such low-status dwellings can only be detected by extensive remote-sensing surveys of apparently empty terrain. The range of commoners was broad; it consisted of everyone not of noble birth, and therefore included everyone from the poorest farmers to wealthy craftsmen and commoners appointed to bureaucratic positions. Commoners engaged in essential production activities, including that of products destined for use by the elite, such as cotton and cacao, as well as subsistence crops for their own use, and utilitarian items such as ceramics and stone tools. Commoners took part in warfare, and could advance socially by proving themselves as outstanding warriors. Commoners paid taxes to the elite in the form of staple goods such as maize, flour and game. It is likely that hard-working commoners who displayed exceptional skills and initiative could become influential members of Maya society.
+
+
+== Warfare ==
+
+Warfare was prevalent in the Maya world. Military campaigns were launched for a variety of reasons, including the control of trade routes and tribute, raids to take captives, scaling up to the complete destruction of an enemy state. Little is known about Maya military organization, logistics, or training. Warfare is depicted in Maya art from the Classic period, and wars and victories are mentioned in hieroglyphic inscriptions. Unfortunately, the inscriptions do not provide information upon the causes of war, or the form it took. In the 8th–9th centuries, intensive warfare resulted in the collapse of the kingdoms of the Petexbatún region of western Petén.
+The rapid abandonment of Aguateca by its inhabitants has provided a rare opportunity to examine the remains of Maya weaponry in situ. Aguateca was stormed by unknown enemies around 810 AD, who overcame its formidable defences and burned the royal palace. The elite inhabitants of the city either fled or were captured, and never returned to collect their abandoned property. The inhabitants of the periphery abandoned the site soon after. This is an example of intensive warfare carried out by an enemy i
+
+### SOURCE S2: Lidar
+https://en.wikipedia.org/wiki/Lidar
+
+Lidar
+https://en.wikipedia.org/wiki/Lidar
+
+Lidar (, an acronym of light detection and ranging or laser imaging, detection, and ranging, often stylized LiDAR) is a method for determining ranges by targeting an object or a surface with a laser and measuring the time for the reflected light to return to the optical receiver. Lidar may operate in a fixed direction (e.g., vertical) or it may scan directions, in a special combination of 3D scanning and laser scanning.
+
+Lidar is used within terrestrial, airborne, and mobile equipment around the globe. It is commonly used to make high-resolution maps, with uses in surveying, geodesy, geomatics, archaeology, geography, geology, geomorphology, seismology, forestry, atmospheric physics, and laser guidance. It is used to make digital 3D representations of areas on the Earth's surface and ocean bottom of the intertidal and near coastal zone by varying the wavelength of light. It has also been increasingly used in control and navigation for autonomous cars and for the helicopter Ingenuity on its record-setting flights over the terrain of Mars. Lidar has since been used extensively for atmospheric research and meteorology. Lidar instruments fitted to aircraft and satellites carry out surveying and mapping –  a recent example being the U.S. Geological Survey Experimental Advanced Airborne Research Lidar. NASA has identified lidar as a key technology for enabling autonomous precision safe landing of future robotic and crewed lunar-landing vehicles.
+
+
+== History and etymology ==
+The essential concept of lidar was originated by E. H. Synge in 1930, who envisaged the use of powerful searchlights to probe the atmosphere.
+Under the direction of Malcolm Stitch, the Hughes Aircraft Company introduced the first lidar-like system in 1961, shortly after the invention of the laser. Intended for satellite tracking, this system combined laser-focused imaging with the ability to calculate distances by measuring the time for a signal to return using appropriate sensors and data acquisition electronics. It was originally called "Colidar" an acronym for "coherent light detecting and ranging", derived from the term "radar", itself an acronym for "radio detection and ranging". All laser rangefinders, laser altimeters and lidar units are derived from the early colidar systems.
+The first practical terrestrial application of a colidar system was the "Colidar Mark II", a large rifle-like laser rangefinder produced in 1963, which had a range of 11 km and an accuracy of 4.5 m, to be used for military targeting. The first mention of lidar as a stand-alone word in 1963 suggests that it originated as a portmanteau of "light" and "radar": "Eventually the laser may provide an extremely sensitive detector of particular wavelengths from distant objects. Meanwhile, it is being used to study the Moon by 'lidar' (light radar) ..."
+The name "photonic radar" is sometimes used to mean visible-spectrum range finding like lidar.
+Lidar's first applications were in meteorology, for which the National Center for Atmospheric Research used it to measure clouds and pollution. The general public became aware of the accuracy and usefulness of lidar systems in 1971 during the Apollo 15 mission, when astronauts used a laser altimeter to map the surface of the Moon.
+Although the English language no longer treats "radar" as an acronym, (i.e., uncapitalized), the word "lidar" was capitalized as "LIDAR" or "LiDAR" in some publications beginning in the 1980s. No consensus exists on capitalization. Various publications refer to lidar as "LIDAR", "LiDAR", "LIDaR", or "Lidar". The USGS uses both "LIDAR" and "lidar", sometimes in the same document; the New York Times predominantly uses "lidar" for staff-written articles, although contributing news feeds such as Reuters may use Lidar.
+
+
+== Principles ==
+
+Lidar uses ultraviolet, visible, or near infrared light to image objects. It can target a wide range of materials, including non-metallic objects, rocks, rain, chemical compounds, aerosols, clouds and even single molecules. A narrow laser beam can map physical features with very high resolutions; for example, an aircraft can map terrain at 30-centimetre (12 in) resolution or better.
+Wavelengths vary to suit the target: from about 10 micrometers (infrared) to approximately 250 nanometers (ultraviolet). Typically, light is reflected via backscattering, as opposed to pure reflection one might find with a mirror. Different types of scattering are used for different lidar applications: most commonly Rayleigh scattering, Mie scattering, Raman scattering, and fluorescence. Suitable combinations of wavelengths can allow remote mapping of atmospheric contents by identifying wavelength-dependent changes in the intensity of the returned signal.
+The name "photonic radar" is sometimes used to mean visible-spectrum range finding like lidar, although photonic radar more strictly refers to radio-frequency range finding using photonics components.
+A lidar determines the distance of an object or a surface with the formula:
+
+d=c⋅t2
+where c is the speed of light, d is the distance between the detector and the object or surface being detected, and t is the time spent for the laser light to travel to the object or surface being detected, then travel back to the detector.
+The two kinds of lidar detection schemes are "incoherent" or direct energy detection (which principally measures amplitude changes of the reflected light) and coherent detection (best for measuring Doppler shifts, or changes in the phase of the reflected light). Coherent systems generally use optical heterodyne detection. This is more sensitive than direct detection and allows them to operate at much lower power, but requires more complex transceivers.
+Both types employ pulse models: either micropulse or high energy. Micropulse systems utilize intermittent bursts of energy. They developed as a result of ever-increasing computer power, combined with advances in laser technology. They use considerably less energy in the laser, typically on the order of one microjoule, and are often "eye-safe", meaning they can be used without safety precautions. High-power systems are common in atmospheric research, where they are widely used for measuring atmospheric parameters: the height, layering and densities of clouds, cloud particle properties (extinction coefficient, backscatter coefficient, depolarization), temperature, pressure, wind, humidity, and trace gas concentration (ozone, methane, nitrous oxide, etc.).
+
+
+== Components ==
+
+
+=== Laser ===
+600–1,000 nm lasers are most common for non-scientific applications. The maximum power of the laser is limited, or an automatic shut-off system which turns the laser off at specific altitudes is used in order to make it eye-safe for the people on the ground.
+One common alternative, 1,550 nm lasers, are eye-safe at relatively high power levels since this wavelength is strongly absorbed by water and barely reaches the retina, though camera sensors can still get damaged. A trade-off though is that current detector technology is less advanced, so these wavelengths are generally used at longer ranges with lower accuracies. They are also used for military applications because 1,550 nm is not visible in night vision goggles, unlike the shorter 1,000 nm infrared laser.
+Airborne topographic mapping lidars generally use 1,064 nm diode-pumped YAG lasers, while bathymetric (underwater depth research) systems generally use 532 nm frequency-doubled diode pumped YAG lasers because 532 nm penetrates water with much less attenuation than 1,064 nm. Laser settings include the laser repetition rate (which controls the data collection speed). Pulse length is generally an attribute of the laser cavity length, the number of passes required through the gain material (YAG, YLF, etc.), and Q-switch (pulsing) speed. Better target resolution is achieved with shorter pulses, provided the lidar receiver detectors and electronics have sufficient bandwidth.
+Microelectromechanical mirrors (MEMS) are not entirely solid-state. However, their tiny form factor provides many of the same cost benefits. A single laser is directed to a single mirror that can be reoriented to view any part of the target field. The mirror spins at a rapid rate. However, MEMS systems generally operate in a single plane (left to right). To add a second dimension generally requires a second mirror that moves up and down. Alternatively, another laser can hit the same mirror from another angle. MEMS systems can be disrupted by shock/vibration and may require repeated calibration.
+
+
+=== Scanner and optics ===
+Image development speed is affected by the speed at which they are scanned. Options to scan the azimuth and elevation include dual oscillating plane mirrors, a combination with a polygon mirror, and a dual axis scanner. Optic choices affect the angular resolution and range that can be detected. A hole mirror or a beam splitter are options to collect a return signal.
+
+
+=== Photodetector and receiver electronics ===
+Two main photodetector technologies are used in lidar: solid-state photodetectors, such as silicon avalanche photodiodes, or photomultipliers. The sensitivity of the receiver is another parameter that has to be balanced in a lidar design.
+
+
+=== Position and navigation systems ===
+Lidar sensors mounted on mobile platforms such as airplanes or satellites require instrumentation to determine the absolute position and orientation of the sensor. Such devices generally include a Global Positioning System receiver and an inertial measurement unit (IMU).
+
+
+=== Sensor ===
+Lidar uses active sensors that supply their own illumination source. The energy source hits objects and the reflected energy is detected and measured by sensors. Distance to the object is determined by recording the time between transmitted and backscattered pulses and by using the speed of light to calculate the distance traveled. Flash lidar allows for 3D imaging because of the camera's ability to emit a larger flash and sense the spatial relationships and dimensions of area of interest with the returned energy. This allows for more accurate imaging because the captured frames do not need to be stitched together, and the system is not sensitive to platform motion. This results in less distortion.
+3D imaging can be achieved using both scanning and non-scanning systems. "3D gated viewing laser radar" is a non-scanning laser ranging system that applies a pulsed laser and a fast gated camera. Research has begun for virtual beam steering using digital light processing (DLP) technology.
+Imaging lidar can also be performed using arrays of high speed detectors and modulation sensitive detector arrays typically built on single chips using complementary metal–oxide–semiconductor (CMOS) and hybrid CMOS/charge-coupled device (CCD) fabrication techniques. In these devices each pixel performs some local processing such as demodulation or gating at high speed, downconverting the signals to video rate so that the array can be read like a camera. Using this technique many thousands of pixels / channels may be acquired simultaneously. High resolution 3D lidar cameras use homodyne detection with an electronic CCD or CMOS shutter.
+A coherent imaging lidar uses synthetic array heterodyne detection to enable a staring single element receiver to act as though it were an imaging array.
+
+
+== Platform ==
+A lidar platform can be oriented to nadir, zenith, or laterally. For example, lidar altimeters look down, an atmospheric lidar looks up, and lidar-based collision avoidance systems are side-looking.
+Laser projections of lidars can be manipulated using various methods and mechanisms to produce a scanning effect: the standard spindle-type, which spins to give a 360-degree view; solid-state lidar, which has a fixed field of view, but no moving parts, and can use either MEMS or optical phased arrays to steer the beams; and flash lidar, which spreads a flash of light over a large field of view before the signal bounces back to a detector.
+
+Lidar operation can be divided into airborne and terrestrial types. The two types require scanners with varying specifications based on the data's purpose, the size of the area to be captured, the range of measurement desired, the cost of equipment, and more. Spaceborne platforms are also possible, using satellite laser altimetry.
+Airborne lidar (also airborne laser scanning) is when a laser scanner, while attached to an aircraft during flight, creates a 3D point cloud model of the landscape. This is currently the most detailed and accurate method of creating digital elevation models, replacing photogrammetry. One major advantage in comparison with photogrammetry is the ability to filter out reflections from vegetation from the point cloud model to create a digital terrain model which represents ground surfaces such as rivers, paths, cultural heritage sites, etc., which are concealed by trees. Within the category of airborne lidar, there is sometimes a distinction made between high-altitude and low-altitude applications, but the main difference is a reduction in both accuracy and point density of data acquired at higher altitudes. 
+
+Multiple commercial lidar systems for unmanned aerial vehicles are currently on the market. These platforms can systematically scan large areas, or provide a cheaper alternative to manned aircraft for smaller scanning operations.
+Terrestrial lidar platforms (also terrestrial laser scanning) happen on the Earth's surface and can be either stationary or mobile. Stationary terrestrial scanning is most common as a survey method, for example in conventional topography, monitoring, cultural heritage documentation and forensics. The 3D point clouds acquired from these types of scanners can be matched with digital images taken of the scanned area from the scanner's location to create realistic looking 3D models in a relatively short time when compared to other technologies. Each point in the point cloud is given the colour of the pixel from the image taken at the same location and direction as the laser beam that created the point.
+Terrestrial lidar mapping involves a process of occupancy grid map generation. The process involves an array of cells divided into grids which employ a process to store the height values when lidar data falls into the respective grid cell. A binary map is then created by applying a particular threshold to the cell values for further processing. The next step is to process the radial distance and z-coordinates from each scan to identify which 3D points correspond to each of the specified grid cell leading to the process of data formation.
+Mobile lidar (also mobile laser scanning) is when two or more scanners are attached to a moving vehicle to collect data along a path. These scanners are almost always paired with other kinds of equipment, including GNSS receivers and IMUs. One example application is surveying streets, where power lines, exact bridge heights, bordering trees, etc. all need to be taken into account. Instead of collecting each of these measurements individually in the field with a tachymeter, a 3D model from a point cloud can be created where all of the measurements needed can be made, depending on the quality of the data collected. This eliminates the problem of forgetting to take a measurement, so long as the model is available, reliable and has an appropriate level of accuracy.
+
+
+== Applications ==
+
+There are a wide variety of lidar applications, in addition to the applications listed below, as it is often mentioned in national lidar dataset programs. These applications are largely determined by the range of effective object detection; resolution, which is how accurately the lidar identifies and classifies objects; and reflectance confusion, meaning how well the lidar can see something in the presence of bright objects, like reflective signs or bright sun.
+Companies are working to cut the cost of lidar sensors, currently anywhere from about US$1,200 to more than $12,000. Lower prices will make lidar more attractive for new markets.
+
+
+=== Energy ===
+
+
+==== Solar photovoltaic deployment optimization ====
+Lidar can be used to assist planners and developers in optimizing solar photovoltaic systems at the city level by determining appropriate roof tops  and for determining shading losses. Recent airborne laser scanning efforts have focused on ways to estimate the amount of solar light hitting vertical building facades, or by incorporating more detailed shading losses by considering the influence from vegetation and larger surrounding terrain.
+
+
+==== Wind farm optimization ====
+Lidar can also be used to increase the energy output from wind farms by accurately measuring wind speeds and wind turbulence. Experimental lidar systems can be mounted on the nacelle of a wind turbine or integrated into the rotating spinner to measure oncoming horizontal winds, winds in the wake of the wind turbine, and proactively adjust blades to protect components and increase power. Lidar is also used to characterise the incident wind resource for comparison with wind turbine power production to verify the performance of the wind turbine by measuring the wind turbine's power curve. Wind farm optimization can be considered a topic in applied eolics. Another aspect of lidar in wind related industry is to use computational fluid dynamics over lidar-scanned surfaces in order to assess the wind potential, which can be used for optimal wind farm placement.
+
+
+=== Atmosphere ===
+
+Initially, based on ruby lasers, lidar for meteorological applications was constructed shortly after the invention of the laser and represents one of the first applications of laser technology. Lidar technology has since expanded vastly in capability and lidar systems are used to perform a range of measurements that include profiling clouds, measuring winds, studying aerosols, and quantifying various atmospheric components. Atmospheric components can in turn provide useful information including surface pressure (by measuring the absorption of oxygen or nitrogen), greenhouse gas emissions (carbon dioxide and methane), photosynthesis (carbon dioxide), fires (carbon monoxide), and humidity (water vapor). Atmospheric lidars can be either ground-based, airborne or satellite-based depending on the type of measurement.
+Atmospheric lidar remote sensing works in two ways:
+
+by measuring backscatter from the atmosphere, and
+by measuring the scattered reflection off the ground (when the lidar is airborne) or other hard surface.
+Backscatter from the atmosphere directly gives a measure of clouds and aerosols. Other derived measurements from backscatter such as winds or cirrus ice crystals require careful selecting of the wavelength and/or polarization detected. Doppler lidar and Rayleigh Doppler lidar are used to measure temperature and wind speed along the beam by measuring the frequency of the backscattered light. The Doppler broadening of gases in motion allows the determination of properties via the resulting frequency shift. Scanning lidars, such as NASA's conical-scanning HARLIE, have been used to measure atmospheric wind velocity. The ESA wind mission ADM-Aeolus will be equipped with a Doppler lidar system in order to provide global measurements of vertical wind profiles. A doppler lidar system was used in the 2008 Summer Olympics to measure wind fields during the yacht competition.
+Doppler lidar systems are also now beginning to be successfully applied in the renewable energy sector to acquire wind speed, turbulence, wind veer, and wind shear data. Both pulsed and continuous wave systems are being used. Pulsed systems use signal timing to obtain vertical distance resolution, whereas continuous wave systems rely on detector focusing.
+The term eolics has been proposed to describe the collaborative and interdisciplinary study of wind using computational fluid mechanics simulations and Doppler lidar measurements.
+The ground reflection of an airborne lidar gives a measure of surface reflectivity (assuming the atmospheric transmittance is well known) at the lidar wavelength, however, the ground reflection is typically used for making absorption measurements of the atmosphere. "Differential absorption lidar" (DIAL) measurements utilize two or more closely spaced (less than 1 nm) wavelengths to factor out surface reflectivity as well as other transmission losses, since these factors are relatively insensitive to wavelength. When tuned to the appropriate absorption lines of a particular gas, DIAL measurements can be used to determine the concentration (mixing ratio) of that particular gas in the atmosphere. This is referred to as an integrated path differential absorption (IPDA) approach, since it is a measure of the integrated absorption along the entire lidar path. IPDA lidars can be either pulsed or CW and typically use two or more wavelengths. IPDA lidars have been used for remote sensing of carbon dioxide and methane.
+Synthetic array lidar allows imaging lidar without the need for an array detector. It can be used for imaging Doppler velocimetry, ultra-fast frame rate imaging (millions of frames per second), as well as for speckle reduction in coherent lidar. An extensive lidar bibliography for atmospheric and hydrospheric applications is given by Grant.
+THOR is a laser designed toward measuring Earth's atmospheric conditions. The laser enters a cloud cover and measures the thickness of the return halo. The sensor has a fiber optic aperture with a width of 7+1⁄2 inches (19 cm) that is used to measure the return light.
+
+
+=== Media ===
+The video for the 2007 song "House of Cards" by Radiohead was believed to be the first use of real-time 3D laser scanning to record a music video. The range data in the video is not completely from a lidar, as structured light scanning is also used.
+In 2020, Apple introduced the fourth generation of iPad Pro with a lidar sensor integrated into the rear camera module, especially developed for augmented reality (AR) experiences. The feature was later included in the iPhone 12 Pro lineup and subsequent Pro models. On Apple devices, lidar empowers portrait mode pictures with night mode, quickens auto focus and improves accuracy in the Measure app.
+In 2022, Wheel of Fortune started using lidar technology to track when Vanna White moves her hand over the puzzle board to reveal letters. The first episode to have this technology was in the season 40 premiere.
+
+
+==== Video games ====
+Recent simulation racing games such as rFactor Pro, iRacing, Assetto Corsa and Project CARS increasingly feature race tracks reproduced from 3D point clouds acquired through lidar surveys, resulting in surfaces replicated with centimeter or millimeter precision in the in-game 3D environment.
+The 2017 exploration game Scanner Sombre, by Introversion Software, uses lidar as a fundamental game mechanic.
+In Build the Earth, lidar is used to create accurate renders of terrain in Minecraft to account for any errors (mainly regarding elevation) in the default generation. The process of rendering terrain into Build the Earth is limited by the amount of data available in region as well as the speed it takes to convert the file into block data.
+
+
+=== Military ===
+Few military applications are known to be in place and are classified (such as the lidar-based speed measurement of the AGM-129 ACM stealth nuclear cruise missile), but a considerable amount of research is underway in their use for imaging. Higher resolution systems collect enough detail to identify targets, such as tanks. Examples of military applications of lidar include the Airborne Laser Mine Detection System (ALMDS) for counter-mine warfare by Areté Associates.
+A NATO report (RTO-TR-SET-098) evaluated the potential technologies to do stand-off detection for the discrimination of biological warfare agents. The potential technologies evaluated were long-wave infrared (LWIR), differential scattering (DISC), and ultraviolet laser-induced fluorescence (UV-LIF). The report concluded that : Based upon the results of the lidar systems tested and discussed above, the Task Group recommends that the best option for the near-term (2008–2010) application of stand-off detection systems is UV-LIF , however, in the long-term, other techniques such as stand-off Raman spectroscopy may prove to be useful for identification of biological warfare agents.
+Short-range compact spectrometric lidar based on laser-induced fluorescence (LIF) would address the presence of bio-threats in aerosol form over critical indoor, semi-enclosed and outdoor venues such as stadiums, subways, and airports. This near real-time capability would enable rapid detection of a bioaerosol release and allow for timely implementation of measures to protect occupants and minimize the extent of contamination.
+The Long-Range Biological Standoff Detection System (LR-BSDS) was developed for the U.S. Army to provide the earliest possible standoff warning of a biological attack. It is an airborne system carried by helicopter to detect synthetic aerosol clouds containing biological and chemical agents at long range. The LR-BSDS, with a detection range of 30 km or more, was fielded in June 1997. Five lidar units produced by the German company Sick AG were used for short range detection on Stanley, the autonomous car that won the 2005 DARPA Grand Challenge.
+A robotic Boeing AH-6 performed a fully autonomous flight in June 2010, including avoiding obstacles using lidar.
+
+
+=== Physical security ===
+Lidar technology enhances physical security by providing precise, privacy-compliant threat detection for applications such as perimeter protection, asset protection, building facade monitoring, and people/vehicle detection. These systems utilize laser-based sensors to create high-density point clouds that function reliably in challenging environmental conditions, including rain, snow, and complete darkness. A key advantage of modern systems is the use of 3D lidar, which creates precise volumetric detection zones capturing height, width, and depth, allowing for the accurate classification of object size and movement speed. Unlike 2D lidar systems, which typically scan a single flat plane and may struggle to distinguish between threats and benign triggers based on height or volume, 3D lidar effectively filters out false alarms caused by small animals or vegetation by analyzing the full spatial dimensions of the detected object.
+
+
+=== Physics and astronomy ===
+A worldwide network of observatories uses lidars to measure the distance to reflectors placed on the Moon, allowing the position of the Moon to be measured with millimeter precision and tests of general relativity to be done. MOLA, the Mars Orbiting Laser Altimeter, used a lidar instrument in a Mars-orbiting satellite (the NASA Mars Global Surveyor) to produce a spectacularly precise global topographic survey of the red planet. Laser altimeters produced global elevation models of Mars, the Moon (Lunar Orbiter Laser Altimeter (LOLA)), and Mercury (Mercury Laser Altimeter (MLA), NEAR–Shoemaker Laser Rangefinder (NLR)). Future missions will also include laser altimeter experiments such as the Ganymede Laser Altimeter (GALA) as part of the Jupiter Icy Moons Explorer (JUICE) mission.
+In September, 2008, the NASA Phoenix lander used lidar to detect snow in the atmosphere of Mars.
+In atmospheric physics, lidar is used as a remote detection instrument to measure densities of certain constituents of the middle and upper atmosphere, such as potassium, sodium, or molecular nitrogen and oxygen. These measurements can be used to calculate temperatures. Lidar can also be used to measure wind speed and to provide information about vertical distribution of the aerosol particles.
+At the JET nuclear fusion research facility in the UK near Abingdon, Oxfordshire, lidar Thomson scattering is used to determine electron density and temperature profiles of the plasma.
+
+
+==== Spaceflight ====
+Lidar is increasingly being utilized for rangefinding and orbital element calculation of relative velocity in proximity operations and stationkeeping of spacecraft. Lidar has also been used for atmospheric studies from space. Short pulses of laser light beamed from a spacecraft can reflect off tiny particles in the atmosphere and back to a telescope aligned with the spacecraft laser. By precisely timing the lidar echo, and by measuring how much laser light is received by the telescope, scientists can accurately determine the location, distribution and nature of the particles. The result is a revolutionary new tool for studying constituents in the atmosphere, from cloud droplets to industrial pollutants, which are difficult to detect by other means.
+Laser altimetry is used to make digital elevation maps of planets, including the Mars Orbital Laser Altimeter (MOLA) mapping of Mars, the Lunar Orbital Laser Altimeter (LOLA) and Lunar Altimeter (LALT) mapping of the Moon, and the Mercury Laser Altimeter (MLA) mapping of Mercury. It is also used to help navigate the helicopter Ingenuity in its record-setting flights over the terrain of Mars.
+
+
+=== Primary industries ===
+
+
+==== Agriculture ====
+
+Agricultural robots have been used for a variety of purposes ranging from seed and fertilizer dispersions, sensing techniques as well as crop scouting for the task of weed control.
+Lidar can help determine where to apply costly fertilizer. It can create a topographical map of the fields and reveal slopes and sun exposure of the farmland. Researchers at the Agricultural Research Service used this topographical data with the farmland yield results from previous years, to categorize land into zones of high, medium, or low yield. This indicates where to apply fertilizer to maximize yield.
+Lidar is now used to monitor insects in the field. The use of lidar can detect the movement and behavior of individual flying insects, with identification down to sex and species. In 2017 a patent application was published on this technology in the United States, Europe, and China.
+Another application is crop mapping in orchards and vineyards, to detect foliage growth and the need for pruning or other maintenance, detect variations in fruit production, or count plants.
+Lidar is useful in GNSS-denied situations, such as nut and fruit orchards, where foliage causes interference for agriculture equipment that would otherwise utilize a precise GNSS fix. Lidar sensors can detect and track the relative position of rows, plants, and other markers so that farming equipment can continue operating until a GNSS fix is reestablished.
+Controlling weeds requires identifying plant species. This can be done by using 3D lidar and machine learning. Lidar produces plant contours as a "point cloud" with range and reflectance values. This data is transformed, and features are extracted from it. If the species is known, the features are added as new data. The species is labelled and its features are initially stored as an example to identify the species in the real environment. This method is efficient because it uses a low-resolution lidar and supervised learning. It includes an easy-to-compute feature set with common statistical features which are independent of the plant size.
+
+
+==== Forestry ====
+
+Lidar systems have also been applied to improve forestry management. Measurements are used to take inventory in forest plots as well as calculate individual tree heights, crown width and crown diameter. Other statistical analysis use lidar data to estimate total plot information such as canopy volume, mean, minimum and maximum heights, vegetation cover, biomass, and carbon density. Aerial lidar was used to map the bush fires in Australia in early 2020. The data was manipulated to view bare earth, and identify healthy and burned vegetation.
+
+
+==== Mining ====
+The calculation 
+
+### SOURCE S3: El Mirador
+https://en.wikipedia.org/wiki/El_Mirador
+
+El Mirador
+https://en.wikipedia.org/wiki/El_Mirador
+
+El Mirador (which translates as 'The Lookout', 'The Viewpoint', or 'The Belvedere') is a large pre-Columbian Middle and Late Preclassic (1000 BC – 250 AD) Maya settlement, located in the north of the modern department of El Petén, Guatemala. It is part of the Mirador-Calakmul Karst Basin of northern Guatemala. El Mirador is considered to be the most important complex of ancient cities from the Preclassic period. It features causeways and pyramids, among which the pyramid of La Danta stands out, one of the tallest and most voluminous in the world.
+The site is estimated to comprise some 800 cities, and the location of La Danta was the epicenter of trade, religious ceremonies, and the royal residence of rulers. Furthermore, the city was interconnected with others via 13 causeways, representing its power over the other Mayan cities in the region. El Mirador has white roads measuring 40 meters wide and between 2 and 5 meters high, forming what researchers consider the world's first highway system or superhighway.
+
+
+== European discovery ==
+Some of the Mirador basin was surveyed in 1885 by Claudio Urrutia, who noted the presence of ruins. But El Mirador had little attention paid to it until Ian Graham spent some time there making the first map of the area in 1962.
+A detailed investigation began in 1978 with an archaeological project under the direction of Bruce Dahlin at Catholic University of America and Ray Matheny at Brigham Young University. Dahlin's work focused primarily on the bajo swamps and mapping, while Matheny's team focused primarily on excavations in the site center and architecture. This project ended in 1983. To the surprise of the archaeologists, it was found that a large amount of construction was not contemporary with the large Maya classic cities in the area, like Tikal and Uaxactun, but rather from centuries earlier in the pre-classic era (see: Mesoamerican chronology).
+In 2003, Richard D. Hansen, a senior scientist from Idaho State University, initiated major investigation, stabilization, and conservation programs at El Mirador with a multi-disciplinary approach, including staff and technical personnel from 52 universities and research institutions from throughout the world. By August 2008, the team had published 168 scientific papers, and produced many technical reports and scientific presentations. 
+In the popular media, documentary films for the History Channel, National Geographic, the Learning Channel, BBC, ABC's 20/20 and Good Morning America, 60 Minutes (Australia), and the Discovery Channel were produced.
+
+
+== History ==
+
+El Mirador flourished from about the 6th century BC to the 1st century AD, reaching its height from the 3rd century BC. Then it experienced a hiatus of construction and perhaps abandonment for generations, followed by re-occupation and further construction in the Late Classic era, and a final abandonment about the end of the 9th century. The civic center of the site covers some 10 square miles (26 km2) with several thousand structures, including monumental architecture from 10 to 72 meters high.
+One of the key elements for this tremendous rise in human population was the many bajos, seasonal swamps, in the region. Tropical-forest soil contains hardly any nutrients, and most of the nutrients present get washed away by rain. Yet the Maya developed a system that was highly productive. In the Mirador basin, the swamps provided the solution. By importing mud from the swamps by the thousands of tonnes, the Maya created mud-covered terraces ready for agriculture. By adding lime to the soil, they elevated the pH, making it suitable for a variety of crops: corn, squash, beans, cacao, cotton and palm. When the ground was depleted of nutrients, adding another layer of mud reinvigorated the fields.
+There are a number of "triadic" structures (around 35 structures), consisting of large artificial platforms topped with a set of 3 summit pyramids. The most notable of such structures are three huge complexes; one is nicknamed El Tigre, with height 55 metres (180 ft); another is called La Danta (or Danta) temple. The La Danta temple measures approximately 72 metres (236 ft) tall from the forest floor, and considering its total volume (2,800,000 cubic meters) is one of the largest pyramids in the world. When the large man-made platform that the temple is built upon (some 180,000 square meters) is included in calculations, La Danta is considered by some archeologists to be one of the largest ancient structures in the world. Also the Los Monos complex is very large (48 meters high) although not as well known. Most of the structures were originally faced with cut stone which was then decorated with large stucco masks depicting the deities of Maya mythology. According to Carlos Morales-Aguilar, a Guatemalan archaeologist from Panthéon-Sorbonne University, the city appears to have been planned from its foundation, as alignments have been found between the architectural groups and main temples, which were possibly related to solar alignments. The study reflects an importance of urban planning and sacred spaces since the first settlers. 
+
+An additional feature of El Mirador is the quantity and size of causeways, internally linking important architectural compounds, and externally linking the numerous major ancient cities within the Mirador Basin during the later part of the Middle and Late Preclassic periods. The causeways are commonly referred to as sacbeob (the plural form of sacbe, meaning "white road" in Mayan, from sac "white" and be "road"). These are raised stone causeways rising 2 to 6 meters above the level of the surrounding landscape and measuring from 20 to 50 meters wide. One sacbe links El Mirador to the neighbouring site of Nakbe, approximately 12 km away, while another joined El Mirador to El Tintal, 20 km away.
+While the city and the sister centers of the Mirador Basin thrived between 300 BC and the Common Era (AD), apparently, the site was abandoned, as were nearly all other major sites in the area, by about 150 AD. A large wall, which must have been as high as 3 to 8 meters, had been constructed on the entire northern, eastern, and southern portions of the West Group of the city prior to its abandonment in the terminal Preclassic period, suggesting a possible threat that had been perceived by this time.
+Another aspect that may have led to the downfall of the system was soil erosion due to deforestation; trees were burned as part of the process of making stucco. The Maya were fond of plastering buildings, houses, floors and even ceramics with layers of lime plaster called stucco. This plaster created a nice smooth surface which facilitated painting. With this stucco, the Maya created many astonishingly beautiful artifacts, as well as smooth-walled pyramids and 'paved' roads. But a darker side to this production became evident when consumption started to evolve into conspicuous consumption. The production of lime needs a large amount of green wood. Archeologists have calculated that for the production of 1 tonne of lime cement, 5 tonnes of limestone and 5 tonnes of wood were needed.
+Excavations in and around the bajos (swamps) revealed the effects of deforestation. When trees vanish, the soil becomes loose and is easily transported by water (e.g. rain). Also, water flows downhill, and the only places in the Basin where it could flow to were these bajos. The nutrient-rich muck that was so vigorously imported from the bajos was now buried under a 2 to 3-metre thick layer of sterile clay. This cut off the driving force behind the sustainable agricultural fields. When you cannot replenish your crop fields, more and more harvests start to fail. In the end the failing crop fields led to starvation and collapse of society.
+In the Late Classic period, c. 700 AD, portions of the site were reoccupied on a more modest scale, with small structures nestled among the ruins of the great preclassic center. The largest structure from this time period is scarcely more than 8 meters high, and many of the preclassic buildings were plundered for stone materials for construction and lime making. The Late Classic occupants, however, were noted scribes and artists. The area of the Mirador Basin is the only known source of the "codex-style ceramics", a particularly fine polychrome ceramic consisting of black line drawings on a cream colored background. The Late Classic occupation was brief, and by about 900 AD the area was again nearly completely abandoned and remains so until the present time.
+
+
+== Archaeology ==
+In November 2026, archaeologists reported the discovery of three additional Maya stucco sculptures at El Mirador. The sculptures were recovered during the 2026 excavation season at the Edificio de los Rostros (Building of the Faces), located within the Casa del Coral architectural group near the monumental La Danta complex. They add to a collection of more than 30 sculpted faces and fragments previously recovered from the building. The three new sculptures require conservation and restoration before their features and possible identities can be established.
+
+
+== Today ==
+Richard D. Hansen, an archaeologist from the University of Utah, is the current director of the Mirador Basin Project, and according to his discoveries here, he thinks that the more than 45 mapped sites in the Mirador Basin may have formed the earliest well-defined political state in Mesoamerica.
+
+Although containing striking examples of Preclassic Maya civilization, the remote location of El Mirador has prevented it from becoming a popular tourist site. Major plans by the current government of Guatemala include El Mirador as an important center of the Cuatro Balam Conservation and Development project.
+
+
+== Threats to Mirador ==
+This large concentration of Preclassic Maya cities in Mesoamerica is threatened by massive deforestation, looting, and destruction caused by equipment used in logging road construction, which itself facilitates intrusive settlements. The Mirador Basin in the far northern Petén region of Guatemala is known for its abundance of sites, many of which are among the largest and earliest in the Maya world. Of 26 known sites, only 14 have been studied; an estimated 30 more await discovery. By the time scholars get there, looters may already have plundered them:
+
+Trafficking in Maya artifacts is big business. George S. Stuart of the National Geographic Society has suggested that 1,000 pieces of fine pottery leave the Maya region each month, not an unreasonable estimate in light of the site damage observed. The most sought-after finds are codex-style ceramics, Late Classic (600–900 CE) black-line-on-cream pottery depicting mythological and historical events. Looters are often paid between $200 and $500 per vessel.  Collectors may pay more than $100,000 for the same pieces in a gallery or at auction. At even minimal prices this amounts to a $10-million-a-month business in stolen cultural property. Collecting Precolumbian art is often viewed as a justifiable means of preserving the past. It is, in fact, a destructive and sometimes violent business, as attested to by the recent assassination in Carmelita of Carlos Catalán, a local chiclero who had become a staunch opponent of looting in Petén.
+
+Since 2003, California-based non-profit organization Global Heritage Fund (GHF) has been working to preserve and protect Mirador. In an October 2010 report titled Saving Our Vanishing Heritage, GHF listed Mirador as one of 12 worldwide heritage sites most "On the Verge" of irreparable loss and destruction, citing deforestation, fires, major logging, poaching, looting, and narcotics trafficking as major threats to the region.
+
+
+
+### SOURCE S4: lidar-101.pdf
+https://coast.noaa.gov/data/digitalcoast/pdf/lidar-101.pdf
+
+lidar-101.pdf
+https://coast.noaa.gov/data/digitalcoast/pdf/lidar-101.pdf
+
+Title: lidar-101.pdf
+
+URL Source: https://coast.noaa.gov/data/digitalcoast/pdf/lidar-101.pdf
+
+Published Time: Wed, 11 Sep 2019 16:08:42 GMT
+
+Number of Pages: 76
+
+Markdown Content:
+Lidar 101: An Introduction to Lidar Technology, Data, and Applications 
+
+## National Oceanic and Atmospheric Administration (NOAA) Coastal Services Center Coastal Geospatial Services Division Coastal Remote Sensing Program 
+
+> November 2012
+
+For More Information: 
+
+Keil Schmid, NOAA Coastal Services Center 
+
+Keil.Schmid@noaa.gov , (843) 202-2620 
+
+Authors and Contributors: 
+
+Jamie Carter, Keil Schmid, Kirk Waters, Lindy Betzhold, 
+
+Brian Hadley, Rebecca Mataosky, and Jennifer Halleran, 
+
+NOAA Coastal Services Center 
+
+Suggested Citation: 
+
+National Oceanic and Atmospheric Administration (NOAA) Coastal Services Center. 2012. “Lidar 101: An Introduction to Lidar Technology, Data, and Applications.” Revised. Charleston, SC: NOAA Coastal Services Center. 
+
+> NOAA Coastal Services Center
+> 2234 S. Hobson Ave. Charleston, SC 29405 (843) 740-1200
+> www.csc.noaa.gov
+> Regional Offices:
+> NOAA Pacific Services Center, NOAA Gulf Coast Services Center, and Offices in the Great Lakes, Mid-Atlantic, Northeast, and West Coast
+
+# Table of Contents 
+
+1.  Introduction  ...............................................................................................................  1
+
+2.  What Is Lidar?  ............................................................................................................  2
+
+Overview  .............................................................................................................................  2
+
+What Is Lidar?  .....................................................................................................................  3
+
+Lidar Platforms ....................................................................................................................  4
+
+Basic Terminology  ...............................................................................................................  5
+
+Basic Principles and Techniques  .........................................................................................  7
+
+Applications – A Quick Overview  ........................................................................................  9
+
+History ...............................................................................................................................  11 
+
+Summary  ...........................................................................................................................  11 
+
+3.  Data Produced by Lidar Sensors ................................................................................  13 
+
+Overview  ...........................................................................................................................  13 
+
+Improvements over Previous Data  ...................................................................................  13 
+
+Vertical Accuracy .........................................................................................................  13 
+
+Horizontal Resolution  .................................................................................................  14 
+
+Temporal Resolution ...................................................................................................  16 
+
+Accuracy ............................................................................................................................  16 
+
+Accuracy Assessment Techniques  ..............................................................................  17 
+
+Descriptive Terms  .......................................................................................................  17 
+
+Data Types .........................................................................................................................  18 
+
+Points  ..........................................................................................................................  18 
+
+Digital Elevation Models (DEMs)  ................................................................................  20 
+
+Contours ......................................................................................................................  23 
+
+Summary  ...........................................................................................................................  24 
+
+4.  Use of Lidar Data ......................................................................................................  25 
+
+Overview  ...........................................................................................................................  25 
+
+Obtaining Lidar ..................................................................................................................  25 
+
+U.S. Interagency Elevation Inventory  .........................................................................  26 
+
+Digital Coast (NOAA Coastal Services Center)  ............................................................  27 Loading Data into a GIS .....................................................................................................  27 
+
+Lidar Data and ArcGIS  .................................................................................................  28 
+
+Metadata ...........................................................................................................................  39 
+
+Summary  ...........................................................................................................................  39 
+
+5.  Data Customization and Specification .......................................................................  41 
+
+Overview  ...........................................................................................................................  41 
+
+Data Attributes ..................................................................................................................  41 
+
+Return Numbers ..........................................................................................................  43 
+
+Classification  ...............................................................................................................  45 
+
+Breaklines ..........................................................................................................................  47 
+
+Accuracy Specification and Tests ......................................................................................  48 
+
+Qualitative Review of Lidar Data  ......................................................................................  50 
+
+Data Attribute Specification in Digital Coast  ....................................................................  53 
+
+Summary  ...........................................................................................................................  55 
+
+6.  Examples of Coastal Lidar Applications  .....................................................................  56 
+
+Overview  ...........................................................................................................................  56 
+
+Shoreline Mapping ............................................................................................................  56 
+
+Inundation Mapping  .........................................................................................................  61 
+
+Wetland Habitat Delineation  ............................................................................................  64 
+
+Summary  ...........................................................................................................................  69 
+
+Table of Abbreviations .....................................................................................................  70 
+
+Works Cited .....................................................................................................................  71 1.  Introduction 
+
+Light detection and ranging (lidar) mapping is an accepted method of generating precise and directly georeferenced spatial information about the shape and surface characteristics of the Earth. Recent advancements in lidar mapping systems and their enabling technologies allow scientists and mapping professionals to examine natural and built environments across a wide range of scales with greater accuracy, precision, and flexibility than ever before. Several national reports issued over the past five years highlight the value and critical need of lidar data. The National Enhanced Elevation Assessment (NEEA) surveyed over 200 federal, state, local, tribal, and nongovernmental organizations to better understand how they use enhanced elevation data, such as lidar data. The over 400 resulting functional activities were grouped into 27 predefined business uses for summary and benefit-cost analysis (NDEP, 2012). Several of these activities will be described in more detail in the applications section of this document. 
+
+There are many considerations and trade-offs that must be understood in order to make sound decisions about the procurement, processing, and application of lidar data. This document provides introductory and overview information, as well as in-depth technical information, to support decision-making in all phases of lidar projects. While the information presented here is not comprehensive, it covers aspects of the technology that are the most common subjects of discussion within the coastal management community. 
+
+> 1
+
+# 2.  What Is Lidar? 
+
+Overview 
+
+Lidar has become an established method for collecting very dense and accurate elevation data across landscapes, shallow-water areas, and project sites. This active remote sensing technique is similar to radar but uses laser light pulses instead of radio waves. Lidar is typically “flown” or collected from planes where it can rapidly collect points over large areas (Figure 2-1). Lidar is also collected from ground-based stationary and mobile platforms. These collection techniques are popular within the surveying and engineering communities because they are capable of producing extremely high accuracies and point densities, thus permitting the development of precise, realistic, three-dimensional representations of railroads, roadways, bridges, buildings, breakwaters, and other shoreline structures. 
+
+Collection of elevation data using lidar has several advantages over most other techniques. Chief among them are higher resolutions, centimeter accuracies, and ground detection in forested terrain. This section will address 1) the basics of lidar, 2) the terminology, and 3) some examples of how the data are routinely used. 
+
+> Figure 2-1. Schematic diagram of airborne lidar performing line scanning resulting in parallel lines of measured points (other scan patterns exist, but this one is fairly common)
+
+2What Is Lidar? 
+
+Lidar, which is commonly spelled LiDAR and also known as LADAR or laser altimetry, is an acronym for light detection and ranging. It refers to a remote sensing technology that emits intense, focused beams of light and measures the time it takes for the reflections to be 
+
+detected by the sensor. This information is used to compute ranges , or distances, to objects. In this manner, lidar is analogous to radar (radio detecting and ranging), except that it is based on discrete pulses of laser light. The three-dimensional coordinates (e.g., x,y,z or latitude, longitude, and elevation) of the target objects are computed from 1) the time difference between the laser pulse being emitted and returned, 2) the angle at which the pulse was “fired,” and 3) the absolute location of the sensor on or above the surface of the Earth. 
+
+There are two classes of remote sensing technologies that are differentiated by the source of energy used to detect a target: passive systems and active systems. Passive systems detect radiation that is generated by an external source of energy, such as the sun, while active systems generate and direct energy toward a target and subsequently detect the radiation. Lidar systems are active systems because they emit pulses of light (i.e. the laser beams) and detect the reflected light. This characteristic allows lidar data to be collected at night when the air is usually clearer and the sky contains less air traffic than in the daytime. In fact, most lidar data are collected at night. Unlike radar, lidar cannot penetrate clouds, rain, or dense haze and must be flown during fair weather. 
+
+Lidar instruments can rapidly measure the Earth’s surface, at sampling rates greater than 150 kilohertz (i.e., 150,000 pulses per second). The resulting product is a densely spaced network of 
+
+highly accurate georeferenced elevation points (Figure 2-2)—often called a point cloud—that 
+
+can be used to generate three-dimensional representations of the Earth’s surface and its features. Many lidar systems operate in the near-infrared region of the electromagnetic spectrum, although some sensors also operate in the green band to penetrate water and detect bottom features. These bathymetric lidar systems can be used in areas with relatively clear water to measure seafloor elevations. Typically, lidar-derived elevations have absolute accuracies of about 6 to 12 inches (15 to 30 centimeters) for older data and 4 to 8 inches (10 to 20 centimeters) for more recent data; relative accuracies (e.g., heights of roofs, hills, banks, and dunes) are even better. The description of accuracy is an important aspect of lidar and will be covered in detail in the following sections. 
+
+> 3Figure 2-2. Lidar point and surface products
+
+The ability to “see under trees” is a recurring goal when acquiring elevation data using remote sensing data collected from above the Earth’s surface (e.g., airplanes or satellites). Most of the larger scale elevation data sets have been generated using remote sensing technologies
+
+### SOURCE S5: Lidar Systems for Precision Navigation and Safe Landing on Planetary Bodies
+https://ntrs.nasa.gov/search.jsp?R=20110012163
+
+Lidar Systems for Precision Navigation and Safe Landing on Planetary Bodies
+https://ntrs.nasa.gov/search.jsp?R=20110012163
+
+Title: Lidar Systems for Precision Navigation and Safe Landing on Planetary Bodies
+
+URL Source: https://ntrs.nasa.gov/search.jsp?R=20110012163
+
+Markdown Content:
+![Image 1: NASA Logo](https://ntrs.nasa.gov/assets/NASA_logo.svg)
+## NTRS
+
+## NTRS - NASA Technical Reports Server
+
+Search
+
+more_vert
+
+[Collections](https://ntrs.nasa.gov/)[About](https://ntrs.nasa.gov/)[Help](https://sti.nasa.gov/contact-us/)[Login](https://ntrs.nasa.gov/)
+
+Press Enter or click the Search button to begin your search.
+
+[Back to Results](https://ntrs.nasa.gov/)
+
+Lidar Systems for Precision Navigation and Safe Landing on Planetary Bodies The ability of lidar technology to provide three-dimensional elevation maps of the terrain, high precision distance to the ground, and approach velocity can enable safe landing of robotic and manned vehicles with a high degree of precision. Currently, NASA is developing novel lidar sensors aimed at needs of future planetary landing missions. These lidar sensors are a 3-Dimensional Imaging Flash Lidar, a Doppler Lidar, and a Laser Altimeter. The Flash Lidar is capable of generating elevation maps of the terrain that indicate hazardous features such as rocks, craters, and steep slopes. The elevation maps collected during the approach phase of a landing vehicle, at about 1 km above the ground, can be used to determine the most suitable safe landing site. The Doppler Lidar provides highly accurate ground relative velocity and distance data allowing for precision navigation to the landing site. Our Doppler lidar utilizes three laser beams pointed to different directions to measure line of sight velocities and ranges to the ground from altitudes of over 2 km. Throughout the landing trajectory starting at altitudes of about 20 km, the Laser Altimeter can provide very accurate ground relative altitude measurements that are used to improve the vehicle position knowledge obtained from the vehicle navigation system. At altitudes from approximately 15 km to 10 km, either the Laser Altimeter or the Flash Lidar can be used to generate contour maps of the terrain, identifying known surface features such as craters, to perform Terrain relative Navigation thus further reducing the vehicle s relative position error. This paper describes the operational capabilities of each lidar sensor and provides a status of their development. Keywords: Laser Remote Sensing, Laser Radar, Doppler Lidar, Flash Lidar, 3-D Imaging, Laser Altimeter, Precession Landing, Hazard Detection
+
+Document ID
+
+ 20110012163 
+
+Acquisition Source
+
+ Langley Research Center 
+
+Document Type
+
+ Conference Paper 
+
+Authors
+
+ Amzajerdian, Farzin _(NASA Langley Research Center Hampton, VA, United States)_
+
+ Pierrottet, Diego F. _(Coherent Applications, Inc. Hampton, VA, United States)_
+
+ Petway, Larry B. _(NASA Langley Research Center Hampton, VA, United States)_
+
+ Hines, Glenn D. _(NASA Langley Research Center Hampton, VA, United States)_
+
+ Roback, Vincent E. _(NASA Langley Research Center Hampton, VA, United States)_
+
+Date Acquired
+
+ August 25, 2013 
+
+Publication Date
+
+ May 24, 2011 
+
+Subject Category
+
+Communications And Radar
+
+Report/Patent Number
+
+NF1676L-12532 Report Number: NF1676L-12532
+
+Meeting Information
+
+Meeting: SPIE ISPDI 2011-International Symposium on Photoelectronic Detection and Imaging 
+
+Location: Beijing 
+
+Country: China 
+
+Start Date: May 24, 2011 
+
+End Date: May 26, 2011 
+
+Funding Number(s)
+
+ WBS: WBS 079749.01.04  
+
+Distribution Limits
+
+ Public 
+
+Copyright
+
+ Public Use Permitted. 
+
+### Available Downloads
+
+Name Type[20110012163.pdf](https://ntrs.nasa.gov/api/citations/20110012163/downloads/20110012163.pdf)STI[cloud_download](https://ntrs.nasa.gov/api/citations/20110012163/downloads/20110012163.pdf?attachment=true "Download Document")[link](https://ntrs.nasa.gov/ "Share Download Link")[visibility](https://ntrs.nasa.gov/ "Preview")
+
+### Related Records
+
+There are no records associated with this record.
+
+visibility_off No Preview Available
+
+[![Image 2: NASA Logo](https://ntrs.nasa.gov/assets/NASA_logo.svg)](https://www.nasa.gov/)
+
+[No Fear Act](https://www.nasa.gov/no-fear-act/) | [Freedom of Information Act](https://www.nasa.gov/foia/) | [Office of the Inspector General](http://oig.nasa.gov/) | [Agency Financial Reports](https://www.nasa.gov/organizations/budget-annual-reports/agency-financial-reports/)
+
+[NASA Web Privacy Policy and Important Notices](https://www.nasa.gov/nasa-web-privacy-policy-and-important-notices/) | [NASA Guidelines for Quality of Information](https://www.nasa.gov/offices/ocio/qualityinfo/index.html)
+
+[Disclaimers, Copyright, Terms of Use](https://sti.nasa.gov/disclaimers) | [Accessibility](https://www.nasa.gov/accessibility/) | [NASA OCIO](https://www.nasa.gov/offices/ocio/home/index.html) | [USA.gov](https://www.usa.gov/) | [NASA.gov](https://www.nasa.gov/)
+
+[Contact Us](https://sti.nasa.gov/contact-us/) | [Site Map](https://ntrs.nasa.gov/sitemap.xml)
+
+![Image 3: STI Logo](https://ntrs.nasa.gov/assets/sti-logo.png)
+
+ NASA Official: JoAnne R. Calhoun  
+ Site Curator: [STI Compliance and Distribution Services](https://sti.nasa.gov/contact-us/)  
+ Last Modified: December 3, 2026
+
+
+### SOURCE S6: What is LIDAR
+https://oceanservice.noaa.gov/facts/lidar.html
+
+What is LIDAR
+https://oceanservice.noaa.gov/facts/lidar.html
+
+Title: What is LIDAR
+
+URL Source: https://oceanservice.noaa.gov/facts/lidar.html
+
+Markdown Content:
+![Image 1: U.S. flag](https://oceanservice.noaa.gov/bs4/img/flag.png) An official website of the United States government.   
+[Here's how you know we're official.](https://oceanservice.noaa.gov/facts/lidar.html#collapse-usa)
+
+##### **Official websites use .gov**
+
+A **.gov** website belongs to an official government organization in the United States.
+
+##### **Secure websites use HTTPS**
+
+A small lock or **https://** means you’ve safely connected to a .gov website. Share sensitive information only on official, secure websites.
+
+Toggle navigation Toggle search
+
+[![Image 2: National Oceanic and Atmospheric Administration logo](https://oceanservice.noaa.gov/bootstrap/img/noaa-logo-rgb-2022.svg)](https://oceanservice.noaa.gov/welcome.html)[National Ocean Service](https://oceanservice.noaa.gov/welcome.html)[National Oceanic and Atmospheric Administration](https://oceanservice.noaa.gov/welcome.html)
+
+Search ![Image 3: search icon](https://oceanservice.noaa.gov/bs4/img/search_icon_black.png)Search National Ocean Service
+
+[](https://oceanservice.noaa.gov/welcome.html)
+
+*   [Home](https://oceanservice.noaa.gov/)
+*   [Ocean Facts](https://oceanservice.noaa.gov/facts/)
+*   [Topics](https://oceanservice.noaa.gov/facts/lidar.html#)[Explore All Topics](https://oceanservice.noaa.gov/topics/)[Arctic](https://oceanservice.noaa.gov/arctic/)[Careers](https://oceanservice.noaa.gov/profiles/)[Deep Seabed Mineral Resources](https://oceanservice.noaa.gov/deep-seabed-mineral-resources/)[Economy](https://oceanservice.noaa.gov/economy/)[Ecosystems](https://oceanservice.noaa.gov/ecosystems/)[Geodesy](https://oceanservice.noaa.gov/geodesy/)[Hazards](https://oceanservice.noaa.gov/hazards/)[International](https://oceanservice.noaa.gov/international/)[Navigation](https://oceanservice.noaa.gov/navigation/)[Observations](https://oceanservice.noaa.gov/observations/)[Ocean](https://oceanservice.noaa.gov/ocean/)[Recreation](https://oceanservice.noaa.gov/recreation/)[Sea Level Rise](https://oceanservice.noaa.gov/hazards/sealevelrise/)[Tools](https://oceanservice.noaa.gov/tools/) 
+*   [Education](https://oceanservice.noaa.gov/education/)
+*   [News](https://oceanservice.noaa.gov/news/)
+*   [Podcasts](https://oceanservice.noaa.gov/podcast/)
+*   [Video](https://oceanservice.noaa.gov/video/)
+*   [Images](https://oceanservice.noaa.gov/gallery/)
+*   [About Us](https://oceanservice.noaa.gov/about/)
+
+1.   [Home](https://oceanservice.noaa.gov/)
+2.   [Facts](https://oceanservice.noaa.gov/facts/)
+3.   What is lidar?
+
+# **What is lidar?**
+
+## Lidar — Light Detection and Ranging — is **a remote sensing method** used to examine the surface of the Earth.
+
+![Image 4: LIDAR image top-down and side view of Loggerhead Key Lighthouse, Dry Tortugas, Florida](https://oceanservice.noaa.gov/facts/lidar-loggerheadlight.jpg)
+
+_Lidar data collected using NOAA survey aircraft reveals a top-down and side view of Loggerhead Key Lighthouse, Dry Tortugas, Florida. NOAA scientists use lidar-generated products to examine both natural and manmade environments. Lidar data supports activities such as inundation and storm surge modeling, hydrodynamic modeling, shoreline mapping, emergency response, [hydrographic surveying](https://oceanservice.noaa.gov/facts/hydrography.html), and coastal vulnerability analysis._
+
+Lidar, which stands for _Light Detection and Ranging,_ is a [remote sensing](https://oceanservice.noaa.gov/facts/remotesensing.html) method that uses light in the form of a pulsed laser to measure ranges (variable distances) to the Earth. These light pulses—combined with other data recorded by the airborne system — generate precise, three-dimensional information about the shape of the Earth and its surface characteristics.
+
+A lidar instrument principally consists of a laser, a scanner, and a specialized [GPS](https://oceanservice.noaa.gov/geodesy/gps/) receiver. Airplanes and helicopters are the most commonly used platforms for acquiring lidar data over broad areas. Two types of lidar are [topographic and bathymetric](https://oceanservice.noaa.gov/facts/bathymetry.html). Topographic lidar typically uses a near-infrared laser to map the land, while bathymetric lidar uses water-penetrating green light to also measure seafloor and riverbed elevations.
+
+![Image 5: LIDAR image Lynnhaven Inlet, Virginia](https://oceanservice.noaa.gov/facts/lidar-lynhaven.jpg)
+
+_A lidar map of Lynnhaven Inlet, Virginia._
+
+Lidar systems allow scientists and mapping professionals to examine both natural and manmade environments with accuracy, precision, and flexibility. NOAA scientists are using lidar to produce more accurate shoreline maps, make digital elevation models for use in geographic information systems, to assist in emergency response operations, and in many other applications.
+
+Lidar data sets for many coastal areas can be downloaded from the Office for Coastal Management [Digital Coast](https://coast.noaa.gov/digitalcoast/) web portal.
+
+##### More **Information**
+
+[Introduction to Lidar](https://coast.noaa.gov/digitalcoast/training/intro-lidar.html)
+
+[National Geodetic Survey](https://geodesy.noaa.gov/)
+
+[What is VDatum?](https://oceanservice.noaa.gov/facts/vdatum.html)
+
+[NOAA's Digital Coast](https://coast.noaa.gov/digitalcoast/)
+
+##### **Search** Our facts
+
+##### [Get **Social**](https://oceanservice.noaa.gov/socialmedia.html)
+
+###### Social
+
+*   [![Image 6: Twitter Logo](https://oceanservice.noaa.gov/bs4/img/icons/twitter-blue.png)](https://twitter.com/noaaocean)
+*   [![Image 7: Facebook Logo](https://oceanservice.noaa.gov/bs4/img/icons/facebook-blue.png)](https://www.facebook.com/usoceangov/)
+*   [![Image 8: Instagram Logo](https://oceanservice.noaa.gov/bs4/img/icons/instagram-blue.png)](https://www.instagram.com/noaaocean/)
+*   [![Image 9: Youtube Logo](https://oceanservice.noaa.gov/bs4/img/icons/youtube-blue.png)](https://www.youtube.com/user/usoceangov)
+*   [![Image 10: LinkedIn Logo](https://oceanservice.noaa.gov/bs4/img/icons/linkedin_blue.png)](https://www.linkedin.com/company/noaa-national-ocean-service)
+
+**How is lidar data collected?**
+
+When an airborne laser is pointed at a targeted area on the ground, the beam of light is reflected by the surface it encounters. A sensor records this reflected light to measure a range. When laser ranges are combined with position and orientation data generated from integrated [GPS](https://oceanservice.noaa.gov/geodesy/gps/) and [Inertial Measurement Unit](http://celebrating200years.noaa.gov/visions/remote_sensing/imu.html) systems, scan angles, and calibration data, the result is a dense, detail-rich group of elevation points, called a "point cloud."
+
+Each point in the point cloud has three-dimensional spatial coordinates (latitude, longitude, and height) that correspond to a particular point on the Earth's surface from which a laser pulse was reflected. The point clouds are used to generate other geospatial products, such as digital elevation models, canopy models, building models, and contours.
+
+  
+
+##### **Last updated:**
+
+###### 09/23/26
+
+**Author:** NOAA
+
+[How to cite this article](https://oceanservice.noaa.gov/about/faq.html)
+
+[Contact Us](https://oceanservice.noaa.gov/contact.html)
+
+[![Image 11: scroll to top arrow icon](https://oceanservice.noaa.gov/bs4/img/Scroll-To-Top_Icon@2x_b.png)](https://oceanservice.noaa.gov/facts/lidar.html#)
+
+*   [Provide Feedback](https://touchpoints.app.cloud.gov/touchpoints/3966cfca/submit)
+*   [Contact Us](https://oceanservice.noaa.gov/contact.html)
+*   [Report an error](https://oceanservice.noaa.gov/contact.html#feedback)
+
+##### Social
+
+*   [![Image 12: X Logo](https://oceanservice.noaa.gov/bs4/img/x-black.png)](https://twitter.com/noaaocean)
+*   [![Image 13: Facebook Logo](https://oceanservice.noaa.gov/bs4/img/facebook-color.png)](https://www.facebook.com/usoceangov/)
+*   [![Image 14: Instagram Logo](https://oceanservice.noaa.gov/bs4/img/instagram-color.png)](https://www.instagram.com/noaaocean/)
+[](https://www.instagram.com/noaaocean/)*   [](https://www.instagram.com/noaaocean/)[![Image 15: Youtube Logo](https://oceanservice.noaa.gov/bs4/img/youtube-color.png)](https://www.youtube.com/user/usoceangov)
+*   [![Image 16: LinkedIn Logo](https://oceanservice.noaa.gov/bs4/img/linkedin-color.png)](https://www.linkedin.com/company/noaa-national-ocean-service)
+
+[![Image 17: NOAA Logo](https://oceanservice.noaa.gov/bootstrap/img/noaa_logo_circle_72x72.svg)](https://www.noaa.gov/)
+_Science. Service.  
+Stewardship._
+
+###### About NOS
+
+*   [About Us](https://oceanservice.noaa.gov/about/welcome.html)
+*   [NOS Program Offices](https://oceanservice.noaa.gov/programs/welcome.html)
+*   [Media Inquiries](https://oceanservice.noaa.gov/contact.html)
+*   [Site Index](https://oceanservice.noaa.gov/sitemap.html)
+*   [Disclaimer](https://oceanservice.noaa.gov/disclaimer.html)
+
+###### More Resources
+
+*   [Freedom of Information Act](https://www.noaa.gov/information-technology/foia)
+*   [Accessibility](https://www.noaa.gov/accessibility)
+*   [Information Quality](https://www.noaa.gov/office-of-chief-information-officer/it-policy-oversight/information-quality)
+*   [Privacy Policy](https://oceanservice.noaa.gov/privacy.html)
+*   [USA.gov](https://www.usa.gov/)
+
+*   [Department of Commerce](https://www.commerce.gov/)
+*   [National Oceanic and Atmospheric Administration (NOAA)](https://www.noaa.gov/)
+*   [National Ocean Service](https://oceanservice.noaa.gov/)
+
+
+### SOURCE S7: Ecologists compare accuracy of Lidar technologies for monitoring forest vegetation
+https://www.sciencedaily.com/releases/2021/07/210708185947.htm
+
+Ecologists compare accuracy of Lidar technologies for monitoring forest vegetation
+https://www.sciencedaily.com/releases/2021/07/210708185947.htm
+
+Title: Ecologists compare accuracy of Lidar technologies for monitoring forest vegetation
+
+URL Source: https://www.sciencedaily.com/releases/2021/07/210708185947.htm
+
+Markdown Content:
+[Skip to main content](https://www.sciencedaily.com/releases/2021/07/210708185947.htm#main)
+
+[![Image 1: ScienceDaily](https://www.sciencedaily.com/images/sd-logo.png)](https://www.sciencedaily.com/ "ScienceDaily")
+
+* * *
+
+Your source for the latest research news
+
+[Follow:](https://www.sciencedaily.com/releases/2021/07/210708185947.htm#)[_Facebook_](https://www.facebook.com/sciencedaily)[_X/Twitter_](https://twitter.com/sciencedaily)[Subscribe:](https://www.sciencedaily.com/releases/2021/07/210708185947.htm#)[_RSS Feeds_](https://www.sciencedaily.com/newsfeeds.htm)[_Newsletter_](https://sciencedaily.substack.com/)
+
+**New!** Sign up for our free **[email newsletter](https://sciencedaily.substack.com/#)**.
+
+Science News
+
+from research organizations
+
+* * *
+
+# Ecologists compare accuracy of Lidar technologies for monitoring forest vegetation
+
+## Findings suggest mobile platforms have great potential for monitoring a variety of forest attributes
+
+Date:July 10, 2021 Source:Northern Arizona University Summary:As light detection and ranging (lidar) technology evolves, forest ecology and ecological restoration researchers have been using these tools in a wide range of applications.Share:
+
+[Facebook](https://www.sciencedaily.com/releases/2021/07/210708185947.htm#)[Twitter](https://www.sciencedaily.com/releases/2021/07/210708185947.htm#)[Pinterest](https://www.sciencedaily.com/releases/2021/07/210708185947.htm#)[LinkedIN](https://www.sciencedaily.com/releases/2021/07/210708185947.htm#)[Email](https://www.sciencedaily.com/releases/2021/07/210708185947.htm#)
+
+FULL STORY
+
+* * *
+
+As light detection and ranging (lidar) technology evolves, forest ecology and ecological restoration researchers have been using these tools in a wide range of applications.
+
+"We needed an accounting of relative accuracy and errors among lidar platforms within a range of forest types and structural configurations," said associate professor Andrew Sánchez Meador, executive director of NAU's Ecological Restoration Institute (ERI).
+
+Sánchez Meador led a study recently published in _Remote Sensing,_ "Adjudicating Perspectives on Forest Structure: How Do Airborne, Terrestrial, and Mobile Lidar-Derived Estimates Compare?." The study compared vegetation attributes at multiple scales derived from piloted airborne (ALS), fixed-location terrestrial (TLS) and mobile lidar scanning (MLS) to see how these tools might be used to provide detailed information on forest structure and composition. The researchers, including postdoctoral scholar Jonathon Donager and PhD student Ryan Blackburn, both of ERI and NAU's School of Forestry, found MLS consistently provided accurate structural metrics and can produce accurate estimates of canopy cover and landscape metrics.
+
+"Our findings suggest that MLS has great potential for monitoring a variety of forest attributes," Sánchez Meador said. "These types of scanners cost a fraction of that of other platforms, work equally well indoors and outdoors, are easily deployed and view the forest the same way humans do -- from down among the trees -- which makes communicating research findings easier."
+
+"As the technology develops further and prices continue to come down," he said, "we expect to see more researchers and managers using these tools for all sorts of applications, from monitoring the effects disturbance events such as fire and flood, to quantifying vital wildlife habitat, to providing baseline data for virtual reality applications and simulation modeling."
+
+As a result of this work, Sánchez Meador and David Huffman, ERI director of research and development, secured funding from the Phoenix-based Salt River Project (SRP) to examine the ability of MLS to rapidly assess forest structural conditions in mixed-conifer forests and the amount and distribution of coarse woody debris, an important component of forest ecosystems.
+
+This research was made possible through funding from NAU's Research Equipment Acquisition Program (REAP), which enabled ERI to purchase a handheld MLS device. This project shows how investment in technology and equipment through the REAP program can be leveraged to support broader, multiple research goals and promote partnerships with companies like SRP.
+
+As ERI's executive director, Sánchez Meador works to advance the institute's focus on restoring western forest landscapes using innovative technologies, service to Native American tribes, promoting novel solutions for the use of tree biomass and wood products and actively engaging with the people and communities that influence land management and depend on these forests.
+
+*   [RELATED TOPICS](https://www.sciencedaily.com/releases/2021/07/210708185947.htm#)
+    *   [Plants & Animals](https://www.sciencedaily.com/news/plants_animals/)
+        *   [Ecology Research](https://www.sciencedaily.com/news/plants_animals/ecology/)
+        *   [Trees](https://www.sciencedaily.com/news/plants_animals/trees/)
+        *   [Invasive Species](https://www.sciencedaily.com/news/plants_animals/invasive_species/)
+        *   [Nature](https://www.sciencedaily.com/news/plants_animals/nature/)
+
+    *   [Earth & Climate](https://www.sciencedaily.com/news/earth_climate/)
+        *   [Ecology](https://www.sciencedaily.com/news/earth_climate/ecology/)
+        *   [Floods](https://www.sciencedaily.com/news/earth_climate/floods/)
+        *   [Forest](https://www.sciencedaily.com/news/earth_climate/forests/)
+        *   [Ecosystems](https://www.sciencedaily.com/news/earth_climate/ecosystems/)
+
+*   [RELATED TERMS](https://www.sciencedaily.com/releases/2021/07/210708185947.htm#)
+    *   [Solar power](https://www.sciencedaily.com/terms/solar_power.htm)
+    *   [Ecology](https://www.sciencedaily.com/terms/ecology.htm)
+    *   [Prairie Restoration](https://www.sciencedaily.com/terms/prairie_restoration.htm)
+    *   [Controlled burn](https://www.sciencedaily.com/terms/controlled_burn.htm)
+    *   [Old growth forest](https://www.sciencedaily.com/terms/old_growth_forest.htm)
+    *   [Antibiotic resistance](https://www.sciencedaily.com/terms/antibiotic_resistance.htm)
+    *   [Ecological succession](https://www.sciencedaily.com/terms/ecological_succession.htm)
+    *   [Unified neutral theory of biodiversity](https://www.sciencedaily.com/terms/unified_neutral_theory_of_biodiversity.htm)
+
+* * *
+
+**Story Source:**
+
+[Materials](https://news.nau.edu/eri-lidar-technology/#.YOmnK24pDUo) provided by [**Northern Arizona University**](http://www.nau.edu/). _Note: Content may be edited for style and length._
+
+* * *
+
+**Journal Reference**:
+
+1.   Jonathon J. Donager, Andrew J. Sánchez Meador, Ryan C. Blackburn. **Adjudicating Perspectives on Forest Structure: How Do Airborne, Terrestrial, and Mobile Lidar-Derived Estimates Compare?**_Remote Sensing_, 2021; 13 (12): 2297 DOI: [10.3390/rs13122297](http://dx.doi.org/10.3390/rs13122297)
+
+* * *
+
+**Cite This Page**:
+
+*   [MLA](https://www.sciencedaily.com/releases/2021/07/210708185947.htm#citation_mla)
+*   [APA](https://www.sciencedaily.com/releases/2021/07/210708185947.htm#citation_apa)
+*   [Chicago](https://www.sciencedaily.com/releases/2021/07/210708185947.htm#citation_chicago)
+
+Northern Arizona University. "Ecologists compare accuracy of Lidar technologies for monitoring forest vegetation." ScienceDaily. ScienceDaily, 10 July 2021. <www.sciencedaily.com/releases/2021/07/210708185947.htm>.
+
+Northern Arizona University. (2021, July 10). Ecologists compare accuracy of Lidar technologies for monitoring forest vegetation. _ScienceDaily_. Retrieved December 24, 2026 from www.sciencedaily.com/releases/2021/07/210708185947.htm
+
+Northern Arizona University. "Ecologists compare accuracy of Lidar technologies for monitoring forest vegetation." ScienceDaily. www.sciencedaily.com/releases/2021/07/210708185947.htm (accessed December 24, 2026).
+
+  
+
+## Explore More
+
+from ScienceDaily
+
+* * *
+
+RELATED STORIES
+
+* * *
+
+[How Playing Songs to Darwin's Finches Helped Biologists Confirm Link Between Environment and the Emergence of New Species](https://www.sciencedaily.com/releases/2024/10/241010142532.htm)
+
+Oct. 10, 2024  They say that hindsight is 20/20, and though the theory of ecological speciation -- which holds that new species emerge in response to ecological changes -- seems to hold in retrospect, it has been ... 
+
+[Reforestation Programs Could Threaten Vast Area of Tropical Grasslands](https://www.sciencedaily.com/releases/2024/02/240215142140.htm)
+
+Feb. 15, 2024  New research reveals the scale of inappropriate reforestation projects across Africa. A new study reveals that an area the size of France is threatened by forest restoration initiatives, such as the ... 
+
+[Diverse Forests Hold Huge Carbon Potential, as Long as We Cut Emissions](https://www.sciencedaily.com/releases/2023/11/231113111644.htm)
+
+Nov. 13, 2023  New study estimates that natural forest recovery could capture approximately 226 Gigatonnes (Gt) of carbon, but only if we also reduce greenhouse gas emissions. Achieving these results requires ... 
+
+[New Technique Maps Large-Scale Impacts of Fire-Induced Permafrost Thaw in Alaska](https://www.sciencedaily.com/releases/2023/02/230214153943.htm)
+
+Feb. 14, 2023  Researchers have developed a machine learning-based ensemble approach to quantify fire-induced thaw settlement across the entire Tanana Flats in Alaska, which encompasses more than 3 million acres. ... 
+
+[Mangrove and Reef Restoration Yield Positive Returns on Investment for Flood Protection, Study Shows](https://www.sciencedaily.com/releases/2022/06/220617122305.htm)
+
+June 17, 2022  Restoration of mangroves and coral reefs can be a cost-effective solution for coastal flood reduction in more than 20 countries across the Caribbean. Researchers used methods from the risk and ... 
+
+[How Does Forest Restoration Affect Water Cycles?](https://www.sciencedaily.com/releases/2022/05/220511123516.htm)
+
+May 11, 2022  How would afforestation and restoration of large areas worldwide affect water-fluxes world wide? A new study has interesting answers. Impacts on precipitation reach far beyond country or even ... 
+
+* * *
+
+TRENDING AT [SCITECHDAILY.com](https://scitechdaily.com/)
+
+* * *
+
+[The Faintest Supernova Ever Seen Just Broke a 30-Year Cosmic Rule](https://scitechdaily.com/the-faintest-supernova-ever-seen-just-broke-a-30-year-cosmic-rule/)
+
+[NASA’s Powerful New Roman Space Telescope Unveils Its First Stunning Images](https://scitechdaily.com/nasas-powerful-new-roman-space-telescope-unveils-its-first-stunning-images/)
+
+[A 20-Year Scientific Assumption Falls as MIT Unlocks New Crystal Structures](https://scitechdaily.com/a-20-year-scientific-assumption-falls-as-mit-unlocks-new-crystal-structures/)
+
+[Dinosaur’s 519-Foot Trail Reveals Secrets Hidden for 110 Million Years](https://scitechdaily.com/dinosaurs-519-foot-trail-reveals-secrets-hidden-for-110-million-years/)
+
+[Print](https://www.sciencedaily.com/releases/2021/07/210708185947.htm#)[Email](https://www.sciencedaily.com/releases/2021/07/210708185947.htm#)[Share](https://www.sciencedaily.com/releases/2021/07/210708185947.htm#)
+
+* * *
+
+## [Breaking](https://www.sciencedaily.com/breaking/)
+
+this hour
+
+* * *
+
+*   [AI Is More Persuasive in Disguise](https://www.sciencedaily.com/releases/2026/12/261223070758.htm)
+*   [Baboons May Share Our Love of Learning](https://www.sciencedaily.com/releases/2026/12/261222065115.htm)
+*   [Lasers Unlock a New Dimension in Microscopy](https://www.sciencedaily.com/releases/2026/12/261211205707.htm)
+*   [Reversing Memory Loss Through the Gut](https://www.sciencedaily.com/releases/2026/12/261218221310.htm)
+*   [Wood Becomes a Transparent Supermaterial](https://www.sciencedaily.com/releases/2026/12/261219011211.htm)
+*   [Webb Finds the Most Distant Little Red Dot](https://www.sciencedaily.com/releases/2026/12/261214013820.htm)
+*   [Baby Elephant’s Extraordinary Reunion](https://www.sciencedaily.com/releases/2026/12/261212075410.htm)
+*   [A Cosmic Speed Demon Could Challenge Einstein](https://www.sciencedaily.com/releases/2026/12/261216074042.htm)
+*   [Bizarre Contagious Cancer Found in Fish](https://www.sciencedaily.com/releases/2026/12/261222065129.htm)
+*   [Surprising Anti-Aging Compounds in Seafood](https://www.sciencedaily.com/releases/2026/12/261221061308.htm)
+
+## Trending Topics
+
+this week
+
+* * *
+
+[PLANTS & ANIMALS](https://www.sciencedaily.com/news/plants_animals/)
+
+[New Species](https://www.sciencedaily.com/news/plants_animals/new_species/)
+
+[Evolutionary Biology](https://www.sciencedaily.com/news/plants_animals/evolution/)
+
+[Food](https://www.sciencedaily.com/news/plants_animals/food/)
+
+[EARTH & CLIMATE](https://www.sciencedaily.com/news/earth_climate/)
+
+[Ecology](https://www.sciencedaily.com/news/earth_climate/ecology/)
+
+[Climate](https://www.sciencedaily.com/news/earth_climate/climate/)
+
+[Global Warming](https://www.sciencedaily.com/news/earth_climate/global_warming/)
+
+[FOSSILS & RUINS](https://www.sciencedaily.com/news/fossils_ruins/)
+
+[Early Humans](https://www.sciencedaily.com/news/fossils_ruins/early_humans/)
+
+[Human Evolution](https://www.sciencedaily.com/news/fossils_ruins/human_evolution/)
+
+## Strange & Offbeat
+
+* * *
+
+[PLANTS & ANIMALS](https://www.sciencedaily.com/news/strange_offbeat/plants_animals/)
+
+[A Bizarre Contagious Cancer Is Spreading from Fish to Fish](https://www.sciencedaily.com/releases/2026/12/261222065129.htm)
+
+[Stanford Scientists Discover a Surprising Seafood That May Reverse Signs of Aging](https://www.sciencedaily.com/releases/2026/12/261221061308.htm)
+
+[This Bacteria-Powered Computer Gets More Powerful as It Grows](https://www.sciencedaily.com/releases/2026/12/261218221246.htm)
+
+[EARTH &
