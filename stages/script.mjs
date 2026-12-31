@@ -9,7 +9,7 @@ const RULES = `Channel: BURIED ATLAS (@BuriedAtlasDocs), faceless voiceover docu
 Voice: warm, wise American storyteller, steady and premium; second person allowed ("If you walked through this gate in 1400 BC..."). Short spoken sentences. No lists, headings, emojis or stage directions inside the narration.
 Every claim must come from the research facts (never invent numbers, names, dates, inscriptions or quotes); "archaeologists think" / "the evidence suggests" where it is not settled; give both sides of a debate. No ancient aliens / lost super-race / Atlantis claims. Human remains described with respect.
 Never: "Welcome to Buried Atlas", "in this video", "smash that like button", hype words (insane, mind-blowing, terrifying), SHOCKING / BREAKING.
-Structure: cold open (the moment of discovery or the object + one impossible true fact + the question, first 30 s) → the place as it was → how it was found (first clue → the people → dig/scan/dive/decipherment → the publication) → what it changed ("we were wrong about...", old idea vs new evidence) → what is still unknown / today's stake → a quiet memorable last line. A fresh question or reveal every 2–3 minutes.`;
+Structure: cold open (the moment of discovery or the object + one impossible true fact + the question, first 30 s) → the place as it was → how it was found (first clue → the people → dig/scan/dive/decipherment → the publication) → what it changed ("we were wrong about...", old idea vs new evidence) → what is still unknown / today's stake → a quiet memorable last line. A fresh question or reveal every 1–2 minutes.`;
 
 const jsonOf = (t) => { const m = t.match(/\{[\s\S]*\}/); if (!m) throw new Error("no JSON in answer"); return JSON.parse(m[0]); };
 
@@ -17,8 +17,8 @@ export default async function script(slug) {
   const t = topicOf(slug), dir = dirOf(slug), log = logTo(slug, "script");
   if (!llmAvailable()) { log("no free LLM here: Claude writes the script from the sources (dashboard → free-Claude packet)"); return { byClaude: true }; }
   const facts = readFileSync(path.join(dir, "research/facts.md"), "utf8");
-  const n = t.scenes || 20, target = t.words || 4000, perScene = Math.round(target / (n - 0.6));
-  const outline = jsonOf(await ask(`${RULES}\n\nTOPIC: ${t.topic}\nANGLE: ${t.angle || "the discovery story first"}\n\nRESEARCH FACTS:\n${facts.slice(0, 32000)}\n\n---\nPlan a ${n}-scene, 25–30 minute documentary (~${target} words) following the structure. The last scene is short (~90 words). Group the scenes into 5–8 chapters.
+  const n = 11, target = 1500 /* every video under 12 minutes (user, 31 Dec 2026) */, perScene = Math.round(target / (n - 0.6));
+  const outline = jsonOf(await ask(`${RULES}\n\nTOPIC: ${t.topic}\nANGLE: ${t.angle || "the discovery story first"}\n\nRESEARCH FACTS:\n${facts.slice(0, 32000)}\n\n---\nPlan a ${n}-scene, 9–11 minute documentary (~${target} words) following the structure. The last scene is short (~70 words). Group the scenes into 4–6 chapters.
 Return ONLY JSON: {"title": "<under 60 chars, honest curiosity: When ___ Was ___ / We Were Wrong About ___ / What They Found Inside ___ / The ___ That Shouldn't Exist>", "hook": "<2 sentences>", "scenes": [{"n": 1, "title": "<3-5 words>", "chapter": "<chapter name if a new chapter starts here, else empty>", "beats": "<what this scene tells, in order>", "facts": ["<facts it uses, with [S#]>"]}]}`, { json: true, maxTokens: 9000 }));
   if (!outline.scenes || outline.scenes.length < n - 4) throw new Error(`outline has ${outline.scenes?.length} scenes`);
   outline.scenes = outline.scenes.filter((x) => x && x.title).slice(0, n).map((x, i) => ({ ...x, n: i + 1 }));
