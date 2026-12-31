@@ -1,5 +1,7 @@
 # Buried Atlas: channel rules
 
+**LENGTH (user, 2026-12-31, stronger than every other length in this file): each video is UNDER 12 minutes; aim for 9–11 minutes.** One strong story, no filler; a fresh question or reveal every 1–2 minutes.
+
 Faceless archaeology-discovery channel, set up 2026-12-11 (second "like Deep Time" channel; same format and the same
 semi-automatic pipeline in `projects/buried-atlas-auto/`). Read `profile.json` first.
 
